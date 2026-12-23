@@ -1,0 +1,37 @@
+{
+  "name": "Nigeria",
+  "iso3": "NGA",
+  "regulator": "National Insurance Commission (NAICOM)",
+  "regulator_url": "https://naicom.gov.ng",
+  "currency": "NGN",
+  "unit_multiplier": 1,
+  "strict": true,
+  "highlight_company": "",
+  "detail_lines": [],
+  "gross_base": [],
+  "line_labels": {
+    "nl_accident": "General accident",
+    "nl_oil_gas": "Oil and gas",
+    "nl_other": "Miscellaneous (incl. bonds, workmen's compensation to 2010)",
+    "annuities": "Annuities",
+    "all_classes": "Whole market"
+  },
+  "source_label": "NAICOM's annual statistical reports and market bulletins",
+  "amounts_note": "In naira, as printed by NAICOM. Market totals only: NAICOM does not name insurers.",
+  "notes": [
+    "Source: NAICOM's ten-year report (2011 to 2020), its 2013 report (for 2009 and 2010), year-end bulletins for 2021 to 2025 and half-year bulletins for June 2024, 2025 and 2026.",
+    "NAICOM publishes the market by class of business. It does not publish figures by insurer, so there are no company pages, shares or rankings.",
+    "Life is one figure to 2020. From 2021 it is split into individual life, group life and annuities: 2023 and 2024 as printed, 2021, 2022, 2025 and 2026 worked out from the printed percentage shares.",
+    "2021 and 2022: net premium is printed gross premium times the printed retention ratio. For 2021, 2022, 2024 and 2025, claims for life and non-life are the printed net loss ratio times net premium, which reproduces NAICOM's printed market total to within 2.1%. These rows say 'derived' in the table column of reference/figures.csv.",
+    "From 2025 the bulletin's 'net premium' row no longer matches its own retention ratios (life: 53% against a printed 94%), but it is the base of the printed loss ratios. It is stored as net earned premium, and net premium is worked out from the retention ratios.",
+    "Claims by class are printed for 2009 to 2020, 2023, June 2025 and June 2026. Net claims are net of reinsurance.",
+    "In the June 2026 net claims table NAICOM prints 181.3bn under life; that is the sum of the non-life classes. Life is 97.8bn, which matches the printed settlement ratio of 94.4%.",
+    "2023 total assets split oddly: life falls and non-life jumps against 2022 (1,004bn against 1,207bn; 1,669bn against 1,122bn). They are shown as printed.",
+    "The naira lost most of its value in 2023 and 2024, so growth in naira overstates growth in dollars. data/processed has US$ values.",
+    "NAICOM's annual market report for 2021 could not be downloaded; the 2021 figures come from its fourth-quarter bulletin."
+  ],
+  "coverage": [
+    "Market by class: gross and net premium, gross and net claims, assets. 2009 to June 2026."
+  ],
+  "known_exceptions": []
+}

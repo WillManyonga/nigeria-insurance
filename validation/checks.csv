@@ -1,0 +1,49 @@
+check,source_file,where,item,expected,got,gap,ok
+splits,annual,2009Q4,_market: non-life lines,153127120000.0,153127120000.0,0.0,1
+splits,annual,2009Q4,_market: life + non-life,189960450000.0,189960450000.0,0.0,1
+splits,annual,2010Q4,_market: non-life lines,157336810000.0,157336810000.0,0.0,1
+splits,annual,2010Q4,_market: life + non-life,200375980000.0,200375980000.0,0.0,1
+splits,annual,2011Q4,_market: non-life lines,175756750000.0,175756750000.0,0.0,1
+splits,annual,2011Q4,_market: life + non-life,233752890000.0,233752880000.0,-10000.0,1
+splits,annual,2012Q4,_market: non-life lines,193493250000.0,193493250000.0,0.0,1
+splits,annual,2012Q4,_market: life + non-life,258402300000.0,258402310000.0,10000.0,1
+splits,annual,2013Q4,_market: non-life lines,196008760000.0,196008760000.0,0.0,1
+splits,annual,2013Q4,_market: life + non-life,276529000000.0,276529000000.0,0.0,1
+splits,annual,2014Q4,_market: non-life lines,195887850000.0,195887850000.0,0.0,1
+splits,annual,2014Q4,_market: life + non-life,281840430000.0,281840430000.0,0.0,1
+splits,annual,2015Q4,_market: non-life lines,198389160000.0,198389160000.0,0.0,1
+splits,annual,2015Q4,_market: life + non-life,289341480000.0,289341480000.0,0.0,1
+splits,annual,2016Q4,_market: non-life lines,201547680000.0,201547680000.0,0.0,1
+splits,annual,2016Q4,_market: life + non-life,326114020000.0,326114020000.0,0.0,1
+splits,annual,2017Q4,_market: non-life lines,219798610000.0,219798610000.0,0.0,1
+splits,annual,2017Q4,_market: life + non-life,372358420000.0,372358420000.0,0.0,1
+splits,annual,2018Q4,_market: non-life lines,245411170000.0,245411170000.0,0.0,1
+splits,annual,2018Q4,_market: life + non-life,426210930000.0,426210930000.0,0.0,1
+splits,annual,2019Q4,_market: non-life lines,281346620000.0,281346620000.0,0.0,1
+splits,annual,2019Q4,_market: life + non-life,508230050000.0,508230050000.0,0.0,1
+splits,annual,2020Q4,_market: non-life lines,282711700000.0,282711700000.0,0.0,1
+splits,annual,2020Q4,_market: life + non-life,514587850000.0,514587850000.0,0.0,1
+splits,annual,2021Q4,_market: life lines,261400000000.0,261400000000.0,0.0,1
+splits,annual,2021Q4,_market: non-life lines,355200000000.0,355200000000.0,0.0,1
+splits,annual,2021Q4,_market: life + non-life,616600000000.0,616600000000.0,0.0,1
+splits,annual,2022Q4,_market: life lines,309900000000.0,309900000000.0,0.0,1
+splits,annual,2022Q4,_market: non-life lines,418300000000.0,418300000000.0,0.0,1
+splits,annual,2022Q4,_market: life + non-life,726200000000.0,728200000000.0,2000000000.0,1
+splits,annual,2023Q4,_market: life lines,388100000000.0,388100000000.0,0.0,1
+splits,annual,2023Q4,_market: non-life lines,615100000000.0,615100000000.0,0.0,1
+splits,annual,2023Q4,_market: life + non-life,1003200000000.0,1003200000000.0,0.0,1
+splits,annual,2024Q4,_market: life lines,469900000000.0,469900000000.0,0.0,1
+splits,annual,2024Q4,_market: non-life lines,1093100000000.0,1093100000000.0,0.0,1
+splits,annual,2024Q4,_market: life + non-life,1562900000000.0,1563000000000.0,100000000.0,1
+splits,annual,2025Q4,_market: life lines,727400000000.0,727400000000.0,0.0,1
+splits,annual,2025Q4,_market: non-life lines,1574400000000.0,1574400000000.0,0.0,1
+splits,annual,2025Q4,_market: life + non-life,2301800000000.0,2301800000000.0,0.0,1
+splits,ytd,2024Q2,_market: life lines,251000000000.0,251000000000.0,0.0,1
+splits,ytd,2024Q2,_market: non-life lines,562100000000.0,562100000000.0,0.0,1
+splits,ytd,2024Q2,_market: life + non-life,813100000000.0,813100000000.0,0.0,1
+splits,ytd,2025Q2,_market: life lines,397500000000.0,397500000000.0,0.0,1
+splits,ytd,2025Q2,_market: non-life lines,816200000000.0,816200000000.0,0.0,1
+splits,ytd,2025Q2,_market: life + non-life,1213700000000.0,1213700000000.0,0.0,1
+splits,ytd,2026Q2,_market: life lines,434800000000.0,434800000000.0,0.0,1
+splits,ytd,2026Q2,_market: non-life lines,850400000000.0,850400000000.0,0.0,1
+splits,ytd,2026Q2,_market: life + non-life,1285200000000.0,1285200000000.0,0.0,1

@@ -1,0 +1,57 @@
+source_file,year,quarter,where,title,rows_read,table_key,layout
+data/raw/annual_2011_2020.pdf,2020,4,14,Table 5: Gross Claims Paid,90,table_5_gross_claims_paid,figures
+data/raw/annual_2011_2020.pdf,2020,4,16,Table 6: Net Claims Paid,70,table_6_net_claims_paid,figures
+data/raw/annual_2011_2020.pdf,2020,4,17,"Table 7 net claims, life",10,table_7_net_claims_life,figures
+data/raw/annual_2011_2020.pdf,2020,4,19,Table 10 total assets,20,table_10_total_assets,figures
+data/raw/annual_2011_2020.pdf,2020,4,3,Table 1: Gross Premium Income,90,table_1_gross_premium_income,figures
+data/raw/annual_2011_2020.pdf,2020,4,8,Table 2: Sequence of Net Premium,90,table_2_sequence_of_net_premium,figures
+data/raw/annual_2013.pdf,2013,4,2,Table 1: GROSS PREMIUM INCOME: GENERAL,20,table_1_gross_premium_income_general,figures
+data/raw/annual_2013.pdf,2013,4,4,Table 2: Retained Premiums of the,20,table_2_retained_premiums_of_the,figures
+data/raw/annual_2013.pdf,2013,4,8,Gross claims by class (table 5),20,gross_claims_by_class_table_5,figures
+data/raw/annual_2013.pdf,2013,4,8,Net claims by class (table 6),18,net_claims_by_class_table_6,figures
+data/raw/bulletin_2021_Q4.pdf,2021,4,11,Table 5 total assets,2,table_5_total_assets,figures
+data/raw/bulletin_2021_Q4.pdf,2021,4,3,Table 1 gross and net premium written,9,table_1_gross_and_net_premium_written,figures
+data/raw/bulletin_2021_Q4.pdf,2021,4,5,derived: printed premium x printed share of life premium,3,derived_printed_premium_x_printed_share_,figures
+data/raw/bulletin_2021_Q4.pdf,2021,4,7,derived: printed premium x printed retention ratio (table 2),9,derived_printed_premium_x_printed_retent,figures
+data/raw/bulletin_2021_Q4.pdf,2021,4,9,derived: printed net loss ratio x net premium,2,derived_printed_net_loss_ratio_x_net_pre,figures
+data/raw/bulletin_2021_Q4.pdf,2021,4,9,derived: printed net loss ratio x net premium / settlement ratio,2,derived_printed_net_loss_ratio_x_net_pre,figures
+data/raw/bulletin_2021_Q4.pdf,2021,4,9,gross claims in the text,1,gross_claims_in_the_text,figures
+data/raw/bulletin_2021_Q4.pdf,2021,4,9,net claims in the text,1,net_claims_in_the_text,figures
+data/raw/bulletin_2022_Q4.pdf,2022,4,10,Table 5 total assets,2,table_5_total_assets,figures
+data/raw/bulletin_2022_Q4.pdf,2022,4,3,Table 1 gross and net premium written,9,table_1_gross_and_net_premium_written,figures
+data/raw/bulletin_2022_Q4.pdf,2022,4,5,derived: printed premium x printed share of life premium,3,derived_printed_premium_x_printed_share_,figures
+data/raw/bulletin_2022_Q4.pdf,2022,4,7,derived: printed premium x printed retention ratio (table 2),9,derived_printed_premium_x_printed_retent,figures
+data/raw/bulletin_2022_Q4.pdf,2022,4,8,gross claims in the text,1,gross_claims_in_the_text,figures
+data/raw/bulletin_2022_Q4.pdf,2022,4,8,net claims in the text,1,net_claims_in_the_text,figures
+data/raw/bulletin_2022_Q4.pdf,2022,4,9,derived: printed net loss ratio x net premium,2,derived_printed_net_loss_ratio_x_net_pre,figures
+data/raw/bulletin_2022_Q4.pdf,2022,4,9,derived: printed net loss ratio x net premium / settlement ratio,2,derived_printed_net_loss_ratio_x_net_pre,figures
+data/raw/bulletin_2023_Q4.pdf,2023,4,11,Table 5 total assets,2,table_5_total_assets,figures
+data/raw/bulletin_2023_Q4.pdf,2023,4,3,Table 1 gross and net premium written,24,table_1_gross_and_net_premium_written,figures
+data/raw/bulletin_2023_Q4.pdf,2023,4,9,Table 3 gross and net claims,24,table_3_gross_and_net_claims,figures
+data/raw/bulletin_2024_Q2.pdf,2024,2,10,Table 5 total assets,2,table_5_total_assets,figures
+data/raw/bulletin_2024_Q2.pdf,2024,2,3,Table 1 gross and net premium written,24,table_1_gross_and_net_premium_written,figures
+data/raw/bulletin_2024_Q2.pdf,2024,2,8,gross claims in the text,1,gross_claims_in_the_text,figures
+data/raw/bulletin_2024_Q2.pdf,2024,2,8,net claims in the text,1,net_claims_in_the_text,figures
+data/raw/bulletin_2024_Q2.pdf,2024,2,9,derived: printed net loss ratio x net premium,2,derived_printed_net_loss_ratio_x_net_pre,figures
+data/raw/bulletin_2024_Q4.pdf,2024,4,10,derived: printed net loss ratio x net premium,2,derived_printed_net_loss_ratio_x_net_pre,figures
+data/raw/bulletin_2024_Q4.pdf,2024,4,10,derived: printed net loss ratio x net premium / settlement ratio,2,derived_printed_net_loss_ratio_x_net_pre,figures
+data/raw/bulletin_2024_Q4.pdf,2024,4,11,Table 5 total assets,2,table_5_total_assets,figures
+data/raw/bulletin_2024_Q4.pdf,2024,4,3,Table 1 gross and net premium written,24,table_1_gross_and_net_premium_written,figures
+data/raw/bulletin_2024_Q4.pdf,2024,4,9,gross claims in the text,1,gross_claims_in_the_text,figures
+data/raw/bulletin_2024_Q4.pdf,2024,4,9,net claims in the text,1,net_claims_in_the_text,figures
+data/raw/bulletin_2025_Q2.pdf,2025,2,10,Table 5 total assets,2,table_5_total_assets,figures
+data/raw/bulletin_2025_Q2.pdf,2025,2,3,Table 1 gross and net premium written,20,table_1_gross_and_net_premium_written,figures
+data/raw/bulletin_2025_Q2.pdf,2025,2,5,derived: printed premium x printed share of life premium,3,derived_printed_premium_x_printed_share_,figures
+data/raw/bulletin_2025_Q2.pdf,2025,2,8,Table 3 gross and net claims,20,table_3_gross_and_net_claims,figures
+data/raw/bulletin_2025_Q4.pdf,2025,4,10,Table 5 total assets,2,table_5_total_assets,figures
+data/raw/bulletin_2025_Q4.pdf,2025,4,3,Table 1 gross and net premium written,20,table_1_gross_and_net_premium_written,figures
+data/raw/bulletin_2025_Q4.pdf,2025,4,5,derived: printed premium x printed share of life premium,3,derived_printed_premium_x_printed_share_,figures
+data/raw/bulletin_2025_Q4.pdf,2025,4,6,derived: printed premium x printed retention ratio (table 2),9,derived_printed_premium_x_printed_retent,figures
+data/raw/bulletin_2025_Q4.pdf,2025,4,8,derived: printed net loss ratio x net premium,2,derived_printed_net_loss_ratio_x_net_pre,figures
+data/raw/bulletin_2025_Q4.pdf,2025,4,8,derived: printed net loss ratio x net premium / settlement ratio,2,derived_printed_net_loss_ratio_x_net_pre,figures
+data/raw/bulletin_2025_Q4.pdf,2025,4,8,gross claims in the text,1,gross_claims_in_the_text,figures
+data/raw/bulletin_2025_Q4.pdf,2025,4,8,net claims in the text,1,net_claims_in_the_text,figures
+data/raw/bulletin_2026_Q2.pdf,2026,2,10,Table 5 total assets,2,table_5_total_assets,figures
+data/raw/bulletin_2026_Q2.pdf,2026,2,3,Table 1 gross and net premium written,20,table_1_gross_and_net_premium_written,figures
+data/raw/bulletin_2026_Q2.pdf,2026,2,5,derived: printed premium x printed share of life premium,3,derived_printed_premium_x_printed_share_,figures
+data/raw/bulletin_2026_Q2.pdf,2026,2,8,Table 3 gross and net claims,20,table_3_gross_and_net_claims,figures

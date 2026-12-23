@@ -1,0 +1,8 @@
+company_id,year,quarter,line,measure,value
+_market,2015,4,nl_oil_gas,gross_premium,65918540000
+_market,2020,4,total,gross_premium,231876150000
+_market,2018,4,total,claims,117322100000
+_market,2023,4,group_life,gross_claims,49400000000
+_market,2024,4,group_life,gross_premium,170500000000
+_market,2026,2,all_classes,gross_premium,1285200000000
+_market,2009,4,nl_motor,net_premium,41635380000

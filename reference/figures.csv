@@ -1,0 +1,749 @@
+report,year,quarter,segment,company_id,printed_name,product,line,measure,value,file,page,table
+2020,2011,4,non_life,_market,,Fire,nl_property,gross_premium,24990020000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2011,4,non_life,_market,,General accident,nl_accident,gross_premium,30706670000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2011,4,non_life,_market,,Motor,nl_motor,gross_premium,45421770000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2011,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_premium,22558840000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2011,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_premium,37289390000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2011,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,14790060000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2011,4,life,_market,,Life,total,gross_premium,57996130000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2011,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_premium,175756750000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2011,4,all,_market,,Industry,all_classes,gross_premium,233752890000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2012,4,non_life,_market,,Fire,nl_property,gross_premium,25831110000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2012,4,non_life,_market,,General accident,nl_accident,gross_premium,33671840000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2012,4,non_life,_market,,Motor,nl_motor,gross_premium,55008410000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2012,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_premium,26077150000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2012,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_premium,45068640000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2012,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,7836100000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2012,4,life,_market,,Life,total,gross_premium,64909060000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2012,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_premium,193493250000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2012,4,all,_market,,Industry,all_classes,gross_premium,258402300000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2013,4,non_life,_market,,Fire,nl_property,gross_premium,22544790000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2013,4,non_life,_market,,General accident,nl_accident,gross_premium,23691750000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2013,4,non_life,_market,,Motor,nl_motor,gross_premium,66246360000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2013,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_premium,14726610000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2013,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_premium,56428480000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2013,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,12370770000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2013,4,life,_market,,Life,total,gross_premium,80520240000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2013,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_premium,196008760000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2013,4,all,_market,,Industry,all_classes,gross_premium,276529000000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2014,4,non_life,_market,,Fire,nl_property,gross_premium,33353180000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2014,4,non_life,_market,,General accident,nl_accident,gross_premium,27700150000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2014,4,non_life,_market,,Motor,nl_motor,gross_premium,42175690000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2014,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_premium,18342520000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2014,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_premium,58200550000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2014,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,16115760000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2014,4,life,_market,,Life,total,gross_premium,85952580000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2014,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_premium,195887850000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2014,4,all,_market,,Industry,all_classes,gross_premium,281840430000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2015,4,non_life,_market,,Fire,nl_property,gross_premium,31720250000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2015,4,non_life,_market,,General accident,nl_accident,gross_premium,29106580000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2015,4,non_life,_market,,Motor,nl_motor,gross_premium,40287300000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2015,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_premium,16582310000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2015,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_premium,65918540000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2015,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,14774180000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2015,4,life,_market,,Life,total,gross_premium,90952320000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2015,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_premium,198389160000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2015,4,all,_market,,Industry,all_classes,gross_premium,289341480000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2016,4,non_life,_market,,Fire,nl_property,gross_premium,38249720000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2016,4,non_life,_market,,General accident,nl_accident,gross_premium,29875530000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2016,4,non_life,_market,,Motor,nl_motor,gross_premium,41428050000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2016,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_premium,16515760000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2016,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_premium,56481380000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2016,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,18997240000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2016,4,life,_market,,Life,total,gross_premium,124566340000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2016,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_premium,201547680000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2016,4,all,_market,,Industry,all_classes,gross_premium,326114020000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2017,4,non_life,_market,,Fire,nl_property,gross_premium,41432580000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2017,4,non_life,_market,,General accident,nl_accident,gross_premium,27678310000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2017,4,non_life,_market,,Motor,nl_motor,gross_premium,45083600000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2017,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_premium,16916210000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2017,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_premium,67520530000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2017,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,21167380000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2017,4,life,_market,,Life,total,gross_premium,152559810000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2017,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_premium,219798610000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2017,4,all,_market,,Industry,all_classes,gross_premium,372358420000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2018,4,non_life,_market,,Fire,nl_property,gross_premium,45036600000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2018,4,non_life,_market,,General accident,nl_accident,gross_premium,28782710000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2018,4,non_life,_market,,Motor,nl_motor,gross_premium,40149330000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2018,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_premium,26472040000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2018,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_premium,82236870000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2018,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,22733620000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2018,4,life,_market,,Life,total,gross_premium,180799760000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2018,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_premium,245411170000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2018,4,all,_market,,Industry,all_classes,gross_premium,426210930000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2019,4,non_life,_market,,Fire,nl_property,gross_premium,52968160000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2019,4,non_life,_market,,General accident,nl_accident,gross_premium,34878190000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2019,4,non_life,_market,,Motor,nl_motor,gross_premium,43878790000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2019,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_premium,27927890000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2019,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_premium,94705480000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2019,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,26988110000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2019,4,life,_market,,Life,total,gross_premium,226883430000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2019,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_premium,281346620000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2019,4,all,_market,,Industry,all_classes,gross_premium,508230050000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2020,4,non_life,_market,,Fire,nl_property,gross_premium,47888270000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2020,4,non_life,_market,,General accident,nl_accident,gross_premium,36587630000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2020,4,non_life,_market,,Motor,nl_motor,gross_premium,47515230000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2020,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_premium,33107780000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2020,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_premium,91877700000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2020,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,25735090000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2020,4,life,_market,,Life,total,gross_premium,231876150000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2020,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_premium,282711700000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2020,4,all,_market,,Industry,all_classes,gross_premium,514587850000.0,data/raw/annual_2011_2020.pdf,3,Table 1: Gross Premium Income
+2020,2011,4,non_life,_market,,Fire,nl_property,net_premium,17366190000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2011,4,non_life,_market,,General accident,nl_accident,net_premium,25281780000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2011,4,non_life,_market,,Motor,nl_motor,net_premium,42735820000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2011,4,non_life,_market,,Marine and aviation,nl_marine_aviation,net_premium,16680440000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2011,4,non_life,_market,,Oil and gas,nl_oil_gas,net_premium,15643540000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2011,4,non_life,_market,,Miscellaneous,nl_other,net_premium,11178790000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2011,4,life,_market,,Life,total,net_premium,52508180000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2011,4,non_life,_market,,Non-life (sum of classes),nl_total,net_premium,128886560000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2011,4,all,_market,,Industry,all_classes,net_premium,181394740000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2012,4,non_life,_market,,Fire,nl_property,net_premium,18607720000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2012,4,non_life,_market,,General accident,nl_accident,net_premium,27957380000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2012,4,non_life,_market,,Motor,nl_motor,net_premium,45618600000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2012,4,non_life,_market,,Marine and aviation,nl_marine_aviation,net_premium,16636390000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2012,4,non_life,_market,,Oil and gas,nl_oil_gas,net_premium,24240470000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2012,4,non_life,_market,,Miscellaneous,nl_other,net_premium,5430700000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2012,4,life,_market,,Life,total,net_premium,50264480000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2012,4,non_life,_market,,Non-life (sum of classes),nl_total,net_premium,138491260000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2012,4,all,_market,,Industry,all_classes,net_premium,188755730000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2013,4,non_life,_market,,Fire,nl_property,net_premium,12545890000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2013,4,non_life,_market,,General accident,nl_accident,net_premium,18831110000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2013,4,non_life,_market,,Motor,nl_motor,net_premium,58502210000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2013,4,non_life,_market,,Marine and aviation,nl_marine_aviation,net_premium,9561030000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2013,4,non_life,_market,,Oil and gas,nl_oil_gas,net_premium,23478330000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2013,4,non_life,_market,,Miscellaneous,nl_other,net_premium,7905540000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2013,4,life,_market,,Life,total,net_premium,73679320000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2013,4,non_life,_market,,Non-life (sum of classes),nl_total,net_premium,130824110000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2013,4,all,_market,,Industry,all_classes,net_premium,204503430000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2014,4,non_life,_market,,Fire,nl_property,net_premium,19966010000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2014,4,non_life,_market,,General accident,nl_accident,net_premium,20765200000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2014,4,non_life,_market,,Motor,nl_motor,net_premium,39746010000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2014,4,non_life,_market,,Marine and aviation,nl_marine_aviation,net_premium,12987830000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2014,4,non_life,_market,,Oil and gas,nl_oil_gas,net_premium,20508830000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2014,4,non_life,_market,,Miscellaneous,nl_other,net_premium,10381080000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2014,4,life,_market,,Life,total,net_premium,79700840000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2014,4,non_life,_market,,Non-life (sum of classes),nl_total,net_premium,124354960000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2014,4,all,_market,,Industry,all_classes,net_premium,204055800000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2015,4,non_life,_market,,Fire,nl_property,net_premium,17295630000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2015,4,non_life,_market,,General accident,nl_accident,net_premium,22218830000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2015,4,non_life,_market,,Motor,nl_motor,net_premium,38296660000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2015,4,non_life,_market,,Marine and aviation,nl_marine_aviation,net_premium,10242060000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2015,4,non_life,_market,,Oil and gas,nl_oil_gas,net_premium,24958040000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2015,4,non_life,_market,,Miscellaneous,nl_other,net_premium,8899340000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2015,4,life,_market,,Life,total,net_premium,83707600000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2015,4,non_life,_market,,Non-life (sum of classes),nl_total,net_premium,121910560000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2015,4,all,_market,,Industry,all_classes,net_premium,205618160000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2016,4,non_life,_market,,Fire,nl_property,net_premium,20397430000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2016,4,non_life,_market,,General accident,nl_accident,net_premium,21516010000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2016,4,non_life,_market,,Motor,nl_motor,net_premium,38720060000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2016,4,non_life,_market,,Marine and aviation,nl_marine_aviation,net_premium,10851240000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2016,4,non_life,_market,,Oil and gas,nl_oil_gas,net_premium,19063490000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2016,4,non_life,_market,,Miscellaneous,nl_other,net_premium,10481840000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2016,4,life,_market,,Life,total,net_premium,117204690000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2016,4,non_life,_market,,Non-life (sum of classes),nl_total,net_premium,121030070000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2016,4,all,_market,,Industry,all_classes,net_premium,238234760000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2017,4,non_life,_market,,Fire,nl_property,net_premium,19638840000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2017,4,non_life,_market,,General accident,nl_accident,net_premium,19979030000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2017,4,non_life,_market,,Motor,nl_motor,net_premium,40190710000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2017,4,non_life,_market,,Marine and aviation,nl_marine_aviation,net_premium,10568120000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2017,4,non_life,_market,,Oil and gas,nl_oil_gas,net_premium,25584080000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2017,4,non_life,_market,,Miscellaneous,nl_other,net_premium,10652530000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2017,4,life,_market,,Life,total,net_premium,138885310000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2017,4,non_life,_market,,Non-life (sum of classes),nl_total,net_premium,126613310000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2017,4,all,_market,,Industry,all_classes,net_premium,265498620000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2018,4,non_life,_market,,Fire,nl_property,net_premium,23233370000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2018,4,non_life,_market,,General accident,nl_accident,net_premium,19498100000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2018,4,non_life,_market,,Motor,nl_motor,net_premium,36875090000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2018,4,non_life,_market,,Marine and aviation,nl_marine_aviation,net_premium,14740780000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2018,4,non_life,_market,,Oil and gas,nl_oil_gas,net_premium,40200310000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2018,4,non_life,_market,,Miscellaneous,nl_other,net_premium,14421850000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2018,4,life,_market,,Life,total,net_premium,166526370000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2018,4,non_life,_market,,Non-life (sum of classes),nl_total,net_premium,148969500000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2018,4,all,_market,,Industry,all_classes,net_premium,315495870000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2019,4,non_life,_market,,Fire,nl_property,net_premium,27106970000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2019,4,non_life,_market,,General accident,nl_accident,net_premium,21652660000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2019,4,non_life,_market,,Motor,nl_motor,net_premium,41452980000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2019,4,non_life,_market,,Marine and aviation,nl_marine_aviation,net_premium,16608870000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2019,4,non_life,_market,,Oil and gas,nl_oil_gas,net_premium,37587140000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2019,4,non_life,_market,,Miscellaneous,nl_other,net_premium,13992110000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2019,4,life,_market,,Life,total,net_premium,207976080000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2019,4,non_life,_market,,Non-life (sum of classes),nl_total,net_premium,158400730000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2019,4,all,_market,,Industry,all_classes,net_premium,366376810000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2020,4,non_life,_market,,Fire,nl_property,net_premium,21411990000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2020,4,non_life,_market,,General accident,nl_accident,net_premium,24992040000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2020,4,non_life,_market,,Motor,nl_motor,net_premium,45069040000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2020,4,non_life,_market,,Marine and aviation,nl_marine_aviation,net_premium,16028050000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2020,4,non_life,_market,,Oil and gas,nl_oil_gas,net_premium,32637940000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2020,4,non_life,_market,,Miscellaneous,nl_other,net_premium,15986030000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2020,4,life,_market,,Life,total,net_premium,212436190000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2020,4,non_life,_market,,Non-life (sum of classes),nl_total,net_premium,156125090000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2020,4,all,_market,,Industry,all_classes,net_premium,368561280000.0,data/raw/annual_2011_2020.pdf,8,Table 2: Sequence of Net Premium
+2020,2011,4,non_life,_market,,Fire,nl_property,gross_claims,4029030000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2011,4,non_life,_market,,General accident,nl_accident,gross_claims,5643910000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2011,4,non_life,_market,,Motor,nl_motor,gross_claims,11721660000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2011,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_claims,1534440000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2011,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_claims,1456380000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2011,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,2406710000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2011,4,life,_market,,Life,total,gross_claims,20815600000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2011,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_claims,26792130000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2011,4,all,_market,,Industry,all_classes,gross_claims,47607740000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2012,4,non_life,_market,,Fire,nl_property,gross_claims,13398700000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2012,4,non_life,_market,,General accident,nl_accident,gross_claims,10387180000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2012,4,non_life,_market,,Motor,nl_motor,gross_claims,16080830000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2012,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_claims,8042040000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2012,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_claims,5370260000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2012,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,2438140000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2012,4,life,_market,,Life,total,gross_claims,23405430000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2012,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_claims,55717150000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2012,4,all,_market,,Industry,all_classes,gross_claims,79122580000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2013,4,non_life,_market,,Fire,nl_property,gross_claims,11815140000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2013,4,non_life,_market,,General accident,nl_accident,gross_claims,9024900000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2013,4,non_life,_market,,Motor,nl_motor,gross_claims,25935580000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2013,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_claims,6288550000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2013,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_claims,13525050000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2013,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,5013560000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2013,4,life,_market,,Life,total,gross_claims,35701760000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2013,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_claims,71602780000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2013,4,all,_market,,Industry,all_classes,gross_claims,107304540000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2014,4,non_life,_market,,Fire,nl_property,gross_claims,15347460000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2014,4,non_life,_market,,General accident,nl_accident,gross_claims,10050140000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2014,4,non_life,_market,,Motor,nl_motor,gross_claims,14512030000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2014,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_claims,5437560000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2014,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_claims,14836490000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2014,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,5372020000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2014,4,life,_market,,Life,total,gross_claims,33601000000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2014,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_claims,65555700000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2014,4,all,_market,,Industry,all_classes,gross_claims,99156700000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2015,4,non_life,_market,,Fire,nl_property,gross_claims,17676020000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2015,4,non_life,_market,,General accident,nl_accident,gross_claims,10550360000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2015,4,non_life,_market,,Motor,nl_motor,gross_claims,17254580000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2015,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_claims,7015320000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2015,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_claims,8661170000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2015,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,4814470000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2015,4,life,_market,,Life,total,gross_claims,45197370000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2015,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_claims,65971920000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2015,4,all,_market,,Industry,all_classes,gross_claims,111169290000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2016,4,non_life,_market,,Fire,nl_property,gross_claims,22927540000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2016,4,non_life,_market,,General accident,nl_accident,gross_claims,10397970000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2016,4,non_life,_market,,Motor,nl_motor,gross_claims,18137150000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2016,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_claims,6879160000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2016,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_claims,13158830000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2016,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,7073910000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2016,4,life,_market,,Life,total,gross_claims,67263780000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2016,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_claims,78574560000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2016,4,all,_market,,Industry,all_classes,gross_claims,145838340000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2017,4,non_life,_market,,Fire,nl_property,gross_claims,23636030000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2017,4,non_life,_market,,General accident,nl_accident,gross_claims,9994790000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2017,4,non_life,_market,,Motor,nl_motor,gross_claims,20849420000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2017,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_claims,5570080000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2017,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_claims,44174340000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2017,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,9717260000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2017,4,life,_market,,Life,total,gross_claims,72506110000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2017,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_claims,113941920000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2017,4,all,_market,,Industry,all_classes,gross_claims,186448030000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2018,4,non_life,_market,,Fire,nl_property,gross_claims,20348490000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2018,4,non_life,_market,,General accident,nl_accident,gross_claims,11175700000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2018,4,non_life,_market,,Motor,nl_motor,gross_claims,17455640000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2018,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_claims,13303840000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2018,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_claims,51141100000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2018,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,7052830000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2018,4,life,_market,,Life,total,gross_claims,131712610000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2018,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_claims,120477600000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2018,4,all,_market,,Industry,all_classes,gross_claims,252190210000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2019,4,non_life,_market,,Fire,nl_property,gross_claims,30967180000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2019,4,non_life,_market,,General accident,nl_accident,gross_claims,13246250000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2019,4,non_life,_market,,Motor,nl_motor,gross_claims,19764950000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2019,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_claims,11349680000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2019,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_claims,20148050000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2019,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,5919150000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2019,4,life,_market,,Life,total,gross_claims,123776030000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2019,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_claims,101395260000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2019,4,all,_market,,Industry,all_classes,gross_claims,225171290000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2020,4,non_life,_market,,Fire,nl_property,gross_claims,33626450000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2020,4,non_life,_market,,General accident,nl_accident,gross_claims,14945240000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2020,4,non_life,_market,,Motor,nl_motor,gross_claims,19068710000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2020,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_claims,12922090000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2020,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_claims,35182120000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2020,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,8182530000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2020,4,life,_market,,Life,total,gross_claims,123307790000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2020,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_claims,123927140000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2020,4,all,_market,,Industry,all_classes,gross_claims,247234930000.0,data/raw/annual_2011_2020.pdf,14,Table 5: Gross Claims Paid
+2020,2011,4,non_life,_market,,Fire,nl_property,claims,4029030000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2011,4,non_life,_market,,General accident,nl_accident,claims,5643910000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2011,4,non_life,_market,,Motor,nl_motor,claims,11721660000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2011,4,non_life,_market,,Marine and aviation,nl_marine_aviation,claims,1534440000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2011,4,non_life,_market,,Oil and gas,nl_oil_gas,claims,1456380000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2011,4,non_life,_market,,Miscellaneous,nl_other,claims,2406710000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2011,4,non_life,_market,,Non-life (sum of classes),nl_total,claims,26792130000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2012,4,non_life,_market,,Fire,nl_property,claims,10168350000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2012,4,non_life,_market,,General accident,nl_accident,claims,8906280000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2012,4,non_life,_market,,Motor,nl_motor,claims,14853840000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2012,4,non_life,_market,,Marine and aviation,nl_marine_aviation,claims,5204590000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2012,4,non_life,_market,,Oil and gas,nl_oil_gas,claims,11899450000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2012,4,non_life,_market,,Miscellaneous,nl_other,claims,2502940000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2012,4,non_life,_market,,Non-life (sum of classes),nl_total,claims,53535450000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2013,4,non_life,_market,,Fire,nl_property,claims,8231680000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2013,4,non_life,_market,,General accident,nl_accident,claims,7290170000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2013,4,non_life,_market,,Motor,nl_motor,claims,22342930000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2013,4,non_life,_market,,Marine and aviation,nl_marine_aviation,claims,4046650000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2013,4,non_life,_market,,Oil and gas,nl_oil_gas,claims,10634250000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2013,4,non_life,_market,,Miscellaneous,nl_other,claims,3114510000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2013,4,non_life,_market,,Non-life (sum of classes),nl_total,claims,55660190000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2014,4,non_life,_market,,Fire,nl_property,claims,10277360000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2014,4,non_life,_market,,General accident,nl_accident,claims,8244550000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2014,4,non_life,_market,,Motor,nl_motor,claims,13348410000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2014,4,non_life,_market,,Marine and aviation,nl_marine_aviation,claims,4227140000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2014,4,non_life,_market,,Oil and gas,nl_oil_gas,claims,11575680000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2014,4,non_life,_market,,Miscellaneous,nl_other,claims,4348470000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2014,4,non_life,_market,,Non-life (sum of classes),nl_total,claims,52021610000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2015,4,non_life,_market,,Fire,nl_property,claims,11066030000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2015,4,non_life,_market,,General accident,nl_accident,claims,7700970000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2015,4,non_life,_market,,Motor,nl_motor,claims,15530320000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2015,4,non_life,_market,,Marine and aviation,nl_marine_aviation,claims,4366970000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2015,4,non_life,_market,,Oil and gas,nl_oil_gas,claims,6806520000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2015,4,non_life,_market,,Miscellaneous,nl_other,claims,3605490000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2015,4,non_life,_market,,Non-life (sum of classes),nl_total,claims,49076300000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2016,4,non_life,_market,,Fire,nl_property,claims,11381100000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2016,4,non_life,_market,,General accident,nl_accident,claims,7113230000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2016,4,non_life,_market,,Motor,nl_motor,claims,16136770000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2016,4,non_life,_market,,Marine and aviation,nl_marine_aviation,claims,4249810000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2016,4,non_life,_market,,Oil and gas,nl_oil_gas,claims,10313600000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2016,4,non_life,_market,,Miscellaneous,nl_other,claims,4566970000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2016,4,non_life,_market,,Non-life (sum of classes),nl_total,claims,53761480000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2017,4,non_life,_market,,Fire,nl_property,claims,9811940000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2017,4,non_life,_market,,General accident,nl_accident,claims,6835370000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2017,4,non_life,_market,,Motor,nl_motor,claims,17903950000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2017,4,non_life,_market,,Marine and aviation,nl_marine_aviation,claims,3053270000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2017,4,non_life,_market,,Oil and gas,nl_oil_gas,claims,13408070000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2017,4,non_life,_market,,Miscellaneous,nl_other,claims,5389040000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2017,4,non_life,_market,,Non-life (sum of classes),nl_total,claims,56401640000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2018,4,non_life,_market,,Fire,nl_property,claims,9266500000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2018,4,non_life,_market,,General accident,nl_accident,claims,8428100000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2018,4,non_life,_market,,Motor,nl_motor,claims,17344020000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2018,4,non_life,_market,,Marine and aviation,nl_marine_aviation,claims,7128170000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2018,4,non_life,_market,,Oil and gas,nl_oil_gas,claims,17122680000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2018,4,non_life,_market,,Miscellaneous,nl_other,claims,4773460000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2018,4,non_life,_market,,Non-life (sum of classes),nl_total,claims,64062930000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2019,4,non_life,_market,,Fire,nl_property,claims,17196690000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2019,4,non_life,_market,,General accident,nl_accident,claims,9547690000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2019,4,non_life,_market,,Motor,nl_motor,claims,17724600000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2019,4,non_life,_market,,Marine and aviation,nl_marine_aviation,claims,7492040000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2019,4,non_life,_market,,Oil and gas,nl_oil_gas,claims,11923770000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2019,4,non_life,_market,,Miscellaneous,nl_other,claims,3455510000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2019,4,non_life,_market,,Non-life (sum of classes),nl_total,claims,67340300000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2020,4,non_life,_market,,Fire,nl_property,claims,18909140000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2020,4,non_life,_market,,General accident,nl_accident,claims,11129000000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2020,4,non_life,_market,,Motor,nl_motor,claims,17647620000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2020,4,non_life,_market,,Marine and aviation,nl_marine_aviation,claims,5784630000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2020,4,non_life,_market,,Oil and gas,nl_oil_gas,claims,16469290000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2020,4,non_life,_market,,Miscellaneous,nl_other,claims,4473240000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2020,2020,4,non_life,_market,,Non-life (sum of classes),nl_total,claims,74412920000.0,data/raw/annual_2011_2020.pdf,16,Table 6: Net Claims Paid
+2013,2009,4,non_life,_market,,Fire,nl_property,gross_premium,19534950000.0,data/raw/annual_2013.pdf,2,Table 1: GROSS PREMIUM INCOME: GENERAL
+2013,2009,4,non_life,_market,,General accident,nl_accident,gross_premium,25918890000.0,data/raw/annual_2013.pdf,2,Table 1: GROSS PREMIUM INCOME: GENERAL
+2013,2009,4,non_life,_market,,Motor,nl_motor,gross_premium,43784170000.0,data/raw/annual_2013.pdf,2,Table 1: GROSS PREMIUM INCOME: GENERAL
+2013,2009,4,non_life,_market,,Workmen's compensation,nl_other,gross_premium,895590000.0,data/raw/annual_2013.pdf,2,Table 1: GROSS PREMIUM INCOME: GENERAL
+2013,2009,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_premium,17191140000.0,data/raw/annual_2013.pdf,2,Table 1: GROSS PREMIUM INCOME: GENERAL
+2013,2009,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_premium,35064760000.0,data/raw/annual_2013.pdf,2,Table 1: GROSS PREMIUM INCOME: GENERAL
+2013,2009,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,10737620000.0,data/raw/annual_2013.pdf,2,Table 1: GROSS PREMIUM INCOME: GENERAL
+2013,2009,4,life,_market,,Life,total,gross_premium,36833330000.0,data/raw/annual_2013.pdf,2,Table 1: GROSS PREMIUM INCOME: GENERAL
+2013,2009,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_premium,153127120000.0,data/raw/annual_2013.pdf,2,Table 1: GROSS PREMIUM INCOME: GENERAL
+2013,2009,4,all,_market,,Industry,all_classes,gross_premium,189960450000.0,data/raw/annual_2013.pdf,2,Table 1: GROSS PREMIUM INCOME: GENERAL
+2013,2010,4,non_life,_market,,Fire,nl_property,gross_premium,24249950000.0,data/raw/annual_2013.pdf,2,Table 1: GROSS PREMIUM INCOME: GENERAL
+2013,2010,4,non_life,_market,,General accident,nl_accident,gross_premium,27816160000.0,data/raw/annual_2013.pdf,2,Table 1: GROSS PREMIUM INCOME: GENERAL
+2013,2010,4,non_life,_market,,Motor,nl_motor,gross_premium,43925650000.0,data/raw/annual_2013.pdf,2,Table 1: GROSS PREMIUM INCOME: GENERAL
+2013,2010,4,non_life,_market,,Workmen's compensation,nl_other,gross_premium,1437450000.0,data/raw/annual_2013.pdf,2,Table 1: GROSS PREMIUM INCOME: GENERAL
+2013,2010,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_premium,21264620000.0,data/raw/annual_2013.pdf,2,Table 1: GROSS PREMIUM INCOME: GENERAL
+2013,2010,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_premium,30509320000.0,data/raw/annual_2013.pdf,2,Table 1: GROSS PREMIUM INCOME: GENERAL
+2013,2010,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,8133660000.0,data/raw/annual_2013.pdf,2,Table 1: GROSS PREMIUM INCOME: GENERAL
+2013,2010,4,life,_market,,Life,total,gross_premium,43039170000.0,data/raw/annual_2013.pdf,2,Table 1: GROSS PREMIUM INCOME: GENERAL
+2013,2010,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_premium,157336810000.0,data/raw/annual_2013.pdf,2,Table 1: GROSS PREMIUM INCOME: GENERAL
+2013,2010,4,all,_market,,Industry,all_classes,gross_premium,200375980000.0,data/raw/annual_2013.pdf,2,Table 1: GROSS PREMIUM INCOME: GENERAL
+2013,2009,4,non_life,_market,,Fire,nl_property,net_premium,13681770000.0,data/raw/annual_2013.pdf,4,Table 2: Retained Premiums of the
+2013,2009,4,non_life,_market,,General accident,nl_accident,net_premium,21183870000.0,data/raw/annual_2013.pdf,4,Table 2: Retained Premiums of the
+2013,2009,4,non_life,_market,,Motor,nl_motor,net_premium,41635380000.0,data/raw/annual_2013.pdf,4,Table 2: Retained Premiums of the
+2013,2009,4,non_life,_market,,Workmen's compensation,nl_other,net_premium,761730000.0,data/raw/annual_2013.pdf,4,Table 2: Retained Premiums of the
+2013,2009,4,non_life,_market,,Marine and aviation,nl_marine_aviation,net_premium,12896920000.0,data/raw/annual_2013.pdf,4,Table 2: Retained Premiums of the
+2013,2009,4,non_life,_market,,Oil and gas,nl_oil_gas,net_premium,8392920000.0,data/raw/annual_2013.pdf,4,Table 2: Retained Premiums of the
+2013,2009,4,non_life,_market,,Miscellaneous,nl_other,net_premium,15522320000.0,data/raw/annual_2013.pdf,4,Table 2: Retained Premiums of the
+2013,2009,4,life,_market,,Life,total,net_premium,33760210000.0,data/raw/annual_2013.pdf,4,Table 2: Retained Premiums of the
+2013,2009,4,non_life,_market,,Non-life (sum of classes),nl_total,net_premium,114074910000.0,data/raw/annual_2013.pdf,4,Table 2: Retained Premiums of the
+2013,2009,4,all,_market,,Industry,all_classes,net_premium,147835130000.0,data/raw/annual_2013.pdf,4,Table 2: Retained Premiums of the
+2013,2010,4,non_life,_market,,Fire,nl_property,net_premium,16796180000.0,data/raw/annual_2013.pdf,4,Table 2: Retained Premiums of the
+2013,2010,4,non_life,_market,,General accident,nl_accident,net_premium,23028980000.0,data/raw/annual_2013.pdf,4,Table 2: Retained Premiums of the
+2013,2010,4,non_life,_market,,Motor,nl_motor,net_premium,41599280000.0,data/raw/annual_2013.pdf,4,Table 2: Retained Premiums of the
+2013,2010,4,non_life,_market,,Workmen's compensation,nl_other,net_premium,1238560000.0,data/raw/annual_2013.pdf,4,Table 2: Retained Premiums of the
+2013,2010,4,non_life,_market,,Marine and aviation,nl_marine_aviation,net_premium,15071670000.0,data/raw/annual_2013.pdf,4,Table 2: Retained Premiums of the
+2013,2010,4,non_life,_market,,Oil and gas,nl_oil_gas,net_premium,12852210000.0,data/raw/annual_2013.pdf,4,Table 2: Retained Premiums of the
+2013,2010,4,non_life,_market,,Miscellaneous,nl_other,net_premium,6541950000.0,data/raw/annual_2013.pdf,4,Table 2: Retained Premiums of the
+2013,2010,4,life,_market,,Life,total,net_premium,37976850000.0,data/raw/annual_2013.pdf,4,Table 2: Retained Premiums of the
+2013,2010,4,non_life,_market,,Non-life (sum of classes),nl_total,net_premium,117128830000.0,data/raw/annual_2013.pdf,4,Table 2: Retained Premiums of the
+2013,2010,4,all,_market,,Industry,all_classes,net_premium,155105680000.0,data/raw/annual_2013.pdf,4,Table 2: Retained Premiums of the
+2013,2009,4,non_life,_market,,Fire,nl_property,gross_claims,15124740000.0,data/raw/annual_2013.pdf,8,Gross claims by class (table 5)
+2013,2009,4,non_life,_market,,General accident,nl_accident,gross_claims,6567450000.0,data/raw/annual_2013.pdf,8,Gross claims by class (table 5)
+2013,2009,4,non_life,_market,,Motor,nl_motor,gross_claims,13040290000.0,data/raw/annual_2013.pdf,8,Gross claims by class (table 5)
+2013,2009,4,non_life,_market,,Workmen's compensation,nl_other,gross_claims,337390000.0,data/raw/annual_2013.pdf,8,Gross claims by class (table 5)
+2013,2009,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_claims,4556600000.0,data/raw/annual_2013.pdf,8,Gross claims by class (table 5)
+2013,2009,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_claims,7372950000.0,data/raw/annual_2013.pdf,8,Gross claims by class (table 5)
+2013,2009,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,2499510000.0,data/raw/annual_2013.pdf,8,Gross claims by class (table 5)
+2013,2009,4,life,_market,,Life,total,gross_claims,12470220000.0,data/raw/annual_2013.pdf,8,Gross claims by class (table 5)
+2013,2009,4,all,_market,,Industry,all_classes,gross_claims,61969150000.0,data/raw/annual_2013.pdf,8,Gross claims by class (table 5)
+2013,2009,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_claims,49498930000.0,data/raw/annual_2013.pdf,8,Gross claims by class (table 5)
+2013,2010,4,non_life,_market,,Fire,nl_property,gross_claims,7794060000.0,data/raw/annual_2013.pdf,8,Gross claims by class (table 5)
+2013,2010,4,non_life,_market,,General accident,nl_accident,gross_claims,6444450000.0,data/raw/annual_2013.pdf,8,Gross claims by class (table 5)
+2013,2010,4,non_life,_market,,Motor,nl_motor,gross_claims,13219030000.0,data/raw/annual_2013.pdf,8,Gross claims by class (table 5)
+2013,2010,4,non_life,_market,,Workmen's compensation,nl_other,gross_claims,281030000.0,data/raw/annual_2013.pdf,8,Gross claims by class (table 5)
+2013,2010,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_claims,2965170000.0,data/raw/annual_2013.pdf,8,Gross claims by class (table 5)
+2013,2010,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_claims,3713640000.0,data/raw/annual_2013.pdf,8,Gross claims by class (table 5)
+2013,2010,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,3172180000.0,data/raw/annual_2013.pdf,8,Gross claims by class (table 5)
+2013,2010,4,life,_market,,Life,total,gross_claims,16225790000.0,data/raw/annual_2013.pdf,8,Gross claims by class (table 5)
+2013,2010,4,all,_market,,Industry,all_classes,gross_claims,53815350000.0,data/raw/annual_2013.pdf,8,Gross claims by class (table 5)
+2013,2010,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_claims,37589560000.0,data/raw/annual_2013.pdf,8,Gross claims by class (table 5)
+2013,2009,4,non_life,_market,,Fire,nl_property,claims,6696890000.0,data/raw/annual_2013.pdf,8,Net claims by class (table 6)
+2013,2009,4,non_life,_market,,General accident,nl_accident,claims,4945070000.0,data/raw/annual_2013.pdf,8,Net claims by class (table 6)
+2013,2009,4,non_life,_market,,Motor,nl_motor,claims,10777660000.0,data/raw/annual_2013.pdf,8,Net claims by class (table 6)
+2013,2009,4,non_life,_market,,Workmen's compensation,nl_other,claims,262990000.0,data/raw/annual_2013.pdf,8,Net claims by class (table 6)
+2013,2009,4,non_life,_market,,Marine and aviation,nl_marine_aviation,claims,3951330000.0,data/raw/annual_2013.pdf,8,Net claims by class (table 6)
+2013,2009,4,non_life,_market,,Oil and gas,nl_oil_gas,claims,8161730000.0,data/raw/annual_2013.pdf,8,Net claims by class (table 6)
+2013,2009,4,non_life,_market,,Miscellaneous,nl_other,claims,1976680000.0,data/raw/annual_2013.pdf,8,Net claims by class (table 6)
+2013,2009,4,life,_market,,Life,total,claims,11029260000.0,data/raw/annual_2013.pdf,8,Net claims by class (table 6)
+2013,2009,4,non_life,_market,,Non-life (sum of classes),nl_total,claims,36772350000.0,data/raw/annual_2013.pdf,8,Net claims by class (table 6)
+2013,2010,4,non_life,_market,,Fire,nl_property,claims,4176380000.0,data/raw/annual_2013.pdf,8,Net claims by class (table 6)
+2013,2010,4,non_life,_market,,General accident,nl_accident,claims,4841850000.0,data/raw/annual_2013.pdf,8,Net claims by class (table 6)
+2013,2010,4,non_life,_market,,Motor,nl_motor,claims,11889220000.0,data/raw/annual_2013.pdf,8,Net claims by class (table 6)
+2013,2010,4,non_life,_market,,Workmen's compensation,nl_other,claims,864810000.0,data/raw/annual_2013.pdf,8,Net claims by class (table 6)
+2013,2010,4,non_life,_market,,Marine and aviation,nl_marine_aviation,claims,2217640000.0,data/raw/annual_2013.pdf,8,Net claims by class (table 6)
+2013,2010,4,non_life,_market,,Oil and gas,nl_oil_gas,claims,-872750000.0,data/raw/annual_2013.pdf,8,Net claims by class (table 6)
+2013,2010,4,non_life,_market,,Miscellaneous,nl_other,claims,1847690000.0,data/raw/annual_2013.pdf,8,Net claims by class (table 6)
+2013,2010,4,life,_market,,Life,total,claims,14758130000.0,data/raw/annual_2013.pdf,8,Net claims by class (table 6)
+2013,2010,4,non_life,_market,,Non-life (sum of classes),nl_total,claims,24964840000.0,data/raw/annual_2013.pdf,8,Net claims by class (table 6)
+2020,2011,4,life,_market,,Life,total,claims,19416200000.0,data/raw/annual_2011_2020.pdf,17,"Table 7 net claims, life"
+2020,2012,4,life,_market,,Life,total,claims,21457900000.0,data/raw/annual_2011_2020.pdf,17,"Table 7 net claims, life"
+2020,2013,4,life,_market,,Life,total,claims,26281900000.0,data/raw/annual_2011_2020.pdf,17,"Table 7 net claims, life"
+2020,2014,4,life,_market,,Life,total,claims,26278500000.0,data/raw/annual_2011_2020.pdf,17,"Table 7 net claims, life"
+2020,2015,4,life,_market,,Life,total,claims,43011600000.0,data/raw/annual_2011_2020.pdf,17,"Table 7 net claims, life"
+2020,2016,4,life,_market,,Life,total,claims,54628400000.0,data/raw/annual_2011_2020.pdf,17,"Table 7 net claims, life"
+2020,2017,4,life,_market,,Life,total,claims,68261700000.0,data/raw/annual_2011_2020.pdf,17,"Table 7 net claims, life"
+2020,2018,4,life,_market,,Life,total,claims,117322100000.0,data/raw/annual_2011_2020.pdf,17,"Table 7 net claims, life"
+2020,2019,4,life,_market,,Life,total,claims,88594800000.0,data/raw/annual_2011_2020.pdf,17,"Table 7 net claims, life"
+2020,2020,4,life,_market,,Life,total,claims,116943200000.0,data/raw/annual_2011_2020.pdf,17,"Table 7 net claims, life"
+2020,2011,4,non_life,_market,,Non-life,nl_total,total_assets,407432200000.0,data/raw/annual_2011_2020.pdf,19,Table 10 total assets
+2020,2011,4,life,_market,,Life,total,total_assets,213662900000.0,data/raw/annual_2011_2020.pdf,19,Table 10 total assets
+2020,2012,4,non_life,_market,,Non-life,nl_total,total_assets,497799400000.0,data/raw/annual_2011_2020.pdf,19,Table 10 total assets
+2020,2012,4,life,_market,,Life,total,total_assets,212827800000.0,data/raw/annual_2011_2020.pdf,19,Table 10 total assets
+2020,2013,4,non_life,_market,,Non-life,nl_total,total_assets,526277800000.0,data/raw/annual_2011_2020.pdf,19,Table 10 total assets
+2020,2013,4,life,_market,,Life,total,total_assets,267601900000.0,data/raw/annual_2011_2020.pdf,19,Table 10 total assets
+2020,2014,4,non_life,_market,,Non-life,nl_total,total_assets,700298500000.0,data/raw/annual_2011_2020.pdf,19,Table 10 total assets
+2020,2014,4,life,_market,,Life,total,total_assets,127231600000.0,data/raw/annual_2011_2020.pdf,19,Table 10 total assets
+2020,2015,4,non_life,_market,,Non-life,nl_total,total_assets,647504100000.0,data/raw/annual_2011_2020.pdf,19,Table 10 total assets
+2020,2015,4,life,_market,,Life,total,total_assets,269748000000.0,data/raw/annual_2011_2020.pdf,19,Table 10 total assets
+2020,2016,4,non_life,_market,,Non-life,nl_total,total_assets,702969300000.0,data/raw/annual_2011_2020.pdf,19,Table 10 total assets
+2020,2016,4,life,_market,,Life,total,total_assets,313906600000.0,data/raw/annual_2011_2020.pdf,19,Table 10 total assets
+2020,2017,4,non_life,_market,,Non-life,nl_total,total_assets,709357500000.0,data/raw/annual_2011_2020.pdf,19,Table 10 total assets
+2020,2017,4,life,_market,,Life,total,total_assets,419116300000.0,data/raw/annual_2011_2020.pdf,19,Table 10 total assets
+2020,2018,4,non_life,_market,,Non-life,nl_total,total_assets,730360200000.0,data/raw/annual_2011_2020.pdf,19,Table 10 total assets
+2020,2018,4,life,_market,,Life,total,total_assets,599585900000.0,data/raw/annual_2011_2020.pdf,19,Table 10 total assets
+2020,2019,4,non_life,_market,,Non-life,nl_total,total_assets,691641500000.0,data/raw/annual_2011_2020.pdf,19,Table 10 total assets
+2020,2019,4,life,_market,,Life,total,total_assets,833461000000.0,data/raw/annual_2011_2020.pdf,19,Table 10 total assets
+2020,2020,4,non_life,_market,,Non-life,nl_total,total_assets,850940700000.0,data/raw/annual_2011_2020.pdf,19,Table 10 total assets
+2020,2020,4,life,_market,,Life,total,total_assets,1201282300000.0,data/raw/annual_2011_2020.pdf,19,Table 10 total assets
+2021,2021,4,non_life,_market,,Motor,nl_motor,gross_premium,54200000000.0,data/raw/bulletin_2021_Q4.pdf,3,Table 1 gross and net premium written
+2021,2021,4,non_life,_market,,Fire,nl_property,gross_premium,67600000000.0,data/raw/bulletin_2021_Q4.pdf,3,Table 1 gross and net premium written
+2021,2021,4,non_life,_market,,General accident,nl_accident,gross_premium,39300000000.0,data/raw/bulletin_2021_Q4.pdf,3,Table 1 gross and net premium written
+2021,2021,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_premium,45000000000.0,data/raw/bulletin_2021_Q4.pdf,3,Table 1 gross and net premium written
+2021,2021,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_premium,106800000000.0,data/raw/bulletin_2021_Q4.pdf,3,Table 1 gross and net premium written
+2021,2021,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,42300000000.0,data/raw/bulletin_2021_Q4.pdf,3,Table 1 gross and net premium written
+2021,2021,4,life,_market,,Life,total,gross_premium,261400000000.0,data/raw/bulletin_2021_Q4.pdf,3,Table 1 gross and net premium written
+2021,2021,4,all,_market,,Market,all_classes,gross_premium,616600000000.0,data/raw/bulletin_2021_Q4.pdf,3,Table 1 gross and net premium written
+2021,2021,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_premium,355200000000.0,data/raw/bulletin_2021_Q4.pdf,3,Table 1 gross and net premium written
+2022,2022,4,non_life,_market,,Motor,nl_motor,gross_premium,62200000000.0,data/raw/bulletin_2022_Q4.pdf,3,Table 1 gross and net premium written
+2022,2022,4,non_life,_market,,Fire,nl_property,gross_premium,93600000000.0,data/raw/bulletin_2022_Q4.pdf,3,Table 1 gross and net premium written
+2022,2022,4,non_life,_market,,General accident,nl_accident,gross_premium,46100000000.0,data/raw/bulletin_2022_Q4.pdf,3,Table 1 gross and net premium written
+2022,2022,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_premium,51000000000.0,data/raw/bulletin_2022_Q4.pdf,3,Table 1 gross and net premium written
+2022,2022,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_premium,125700000000.0,data/raw/bulletin_2022_Q4.pdf,3,Table 1 gross and net premium written
+2022,2022,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,39700000000.0,data/raw/bulletin_2022_Q4.pdf,3,Table 1 gross and net premium written
+2022,2022,4,life,_market,,Life,total,gross_premium,309900000000.0,data/raw/bulletin_2022_Q4.pdf,3,Table 1 gross and net premium written
+2022,2022,4,all,_market,,Market,all_classes,gross_premium,726200000000.0,data/raw/bulletin_2022_Q4.pdf,3,Table 1 gross and net premium written
+2022,2022,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_premium,418300000000.0,data/raw/bulletin_2022_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,non_life,_market,,Motor,nl_motor,gross_premium,114900000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,non_life,_market,,Fire,nl_property,gross_premium,148000000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,non_life,_market,,General accident,nl_accident,gross_premium,59000000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_premium,69100000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_premium,167800000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,56300000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,life,_market,,Individual life,individual_life,gross_premium,161200000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,life,_market,,Group life,group_life,gross_premium,108800000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,life,_market,,Annuity,annuities,gross_premium,118100000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,all,_market,,Market,all_classes,gross_premium,1003200000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_premium,615100000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,life,_market,,Life (sum of classes),total,gross_premium,388100000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,non_life,_market,,Motor,nl_motor,net_premium,100400000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,non_life,_market,,Fire,nl_property,net_premium,75400000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,non_life,_market,,General accident,nl_accident,net_premium,38900000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,non_life,_market,,Marine and aviation,nl_marine_aviation,net_premium,33500000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,non_life,_market,,Oil and gas,nl_oil_gas,net_premium,54600000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,non_life,_market,,Miscellaneous,nl_other,net_premium,26200000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,life,_market,,Individual life,individual_life,net_premium,151200000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,life,_market,,Group life,group_life,net_premium,82000000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,life,_market,,Annuity,annuities,net_premium,107200000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,all,_market,,Market,all_classes,net_premium,669400000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,non_life,_market,,Non-life (sum of classes),nl_total,net_premium,329000000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,life,_market,,Life (sum of classes),total,net_premium,340400000000.0,data/raw/bulletin_2023_Q4.pdf,3,Table 1 gross and net premium written
+2023,2023,4,non_life,_market,,Motor,nl_motor,gross_claims,32100000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,non_life,_market,,Fire,nl_property,gross_claims,61500000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,non_life,_market,,General accident,nl_accident,gross_claims,22300000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_claims,16900000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_claims,157100000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,non_life,_market,,Miscellaneous,nl_other,gross_claims,22400000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,life,_market,,Individual life,individual_life,gross_claims,89300000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,life,_market,,Group life,group_life,gross_claims,49400000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,life,_market,,Annuity,annuities,gross_claims,85500000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,all,_market,,Market,all_classes,gross_claims,536500000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_claims,312300000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,life,_market,,Life (sum of classes),total,gross_claims,224200000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,non_life,_market,,Motor,nl_motor,claims,31000000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,non_life,_market,,Fire,nl_property,claims,41300000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,non_life,_market,,General accident,nl_accident,claims,17000000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,non_life,_market,,Marine and aviation,nl_marine_aviation,claims,12000000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,non_life,_market,,Oil and gas,nl_oil_gas,claims,54600000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,non_life,_market,,Miscellaneous,nl_other,claims,14100000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,life,_market,,Individual life,individual_life,claims,84300000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,life,_market,,Group life,group_life,claims,44600000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,life,_market,,Annuity,annuities,claims,84200000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,all,_market,,Market,all_classes,claims,382900000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,non_life,_market,,Non-life (sum of classes),nl_total,claims,170000000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2023,2023,4,life,_market,,Life (sum of classes),total,claims,213100000000.0,data/raw/bulletin_2023_Q4.pdf,9,Table 3 gross and net claims
+2024,2024,4,non_life,_market,,Motor,nl_motor,gross_premium,160400000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,non_life,_market,,Fire,nl_property,gross_premium,238700000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,non_life,_market,,General accident,nl_accident,gross_premium,95700000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_premium,136300000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_premium,375000000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,87000000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,life,_market,,Individual life,individual_life,gross_premium,149900000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,life,_market,,Group life,group_life,gross_premium,170500000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,life,_market,,Annuity,annuities,gross_premium,149500000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,all,_market,,Market,all_classes,gross_premium,1562900000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_premium,1093100000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,life,_market,,Life (sum of classes),total,gross_premium,469900000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,non_life,_market,,Motor,nl_motor,net_premium,127400000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,non_life,_market,,Fire,nl_property,net_premium,154700000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,non_life,_market,,General accident,nl_accident,net_premium,84600000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,non_life,_market,,Marine and aviation,nl_marine_aviation,net_premium,76200000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,non_life,_market,,Oil and gas,nl_oil_gas,net_premium,166800000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,non_life,_market,,Miscellaneous,nl_other,net_premium,45100000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,life,_market,,Individual life,individual_life,net_premium,124400000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,life,_market,,Group life,group_life,net_premium,120500000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,life,_market,,Annuity,annuities,net_premium,75600000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,all,_market,,Market,all_classes,net_premium,975100000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,non_life,_market,,Non-life (sum of classes),nl_total,net_premium,654800000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,4,life,_market,,Life (sum of classes),total,net_premium,320500000000.0,data/raw/bulletin_2024_Q4.pdf,3,Table 1 gross and net premium written
+2024,2024,2,non_life,_market,,Motor,nl_motor,gross_premium,86900000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,non_life,_market,,Fire,nl_property,gross_premium,98200000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,non_life,_market,,General accident,nl_accident,gross_premium,49500000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,non_life,_market,,Marine and aviation,nl_marine_aviation,gross_premium,70600000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,non_life,_market,,Oil and gas,nl_oil_gas,gross_premium,220300000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,non_life,_market,,Miscellaneous,nl_other,gross_premium,36600000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,life,_market,,Individual life,individual_life,gross_premium,86600000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,life,_market,,Group life,group_life,gross_premium,89800000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,life,_market,,Annuity,annuities,gross_premium,74600000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,all,_market,,Market,all_classes,gross_premium,813100000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,non_life,_market,,Non-life (sum of classes),nl_total,gross_premium,562100000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,life,_market,,Life (sum of classes),total,gross_premium,251000000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,non_life,_market,,Motor,nl_motor,net_premium,61100000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,non_life,_market,,Fire,nl_property,net_premium,50700000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,non_life,_market,,General accident,nl_accident,net_premium,26000000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,non_life,_market,,Marine and aviation,nl_marine_aviation,net_premium,27500000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,non_life,_market,,Oil and gas,nl_oil_gas,net_premium,70000000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,non_life,_market,,Miscellaneous,nl_other,net_premium,11800000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,life,_market,,Individual life,individual_life,net_premium,85100000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,life,_market,,Group life,group_life,net_premium,61300000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,life,_market,,Annuity,annuities,net_premium,74200000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,all,_market,,Market,all_classes,net_premium,467700000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,non_life,_market,,Non-life (sum of classes),nl_total,net_premium,247100000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2024,2024,2,life,_market,,Life (sum of classes),total,net_premium,220600000000.0,data/raw/bulletin_2024_Q2.pdf,3,Table 1 gross and net premium written
+2025,2025,2,non_life,_market,,Motor,nl_motor,gross_premium,129300000000.0,data/raw/bulletin_2025_Q2.pdf,3,Table 1 gross and net premium written
+2025,2025,2,non_life,_market,,Fire,nl_property,gross_premium,154400000000.0,data/raw/bulletin_2025_Q2.pdf,3,Table 1 gross and net premium written
+2025,2025,2,non_life,_market,,General accident,nl_accident,gross_premium,72500000000.0,data/raw/bulletin_2025_Q2.pdf,3,Table 1 gross and net premium written
+2025,2025,2,non_life,_market,,Marine,nl_marine_aviation,gross_premium,72100000000.0,data/raw/bulletin_2025_Q2.pdf,3,Table 1 gross and net premium written
+2025,2025,2,non_life,_market,,Aviation,nl_marine_aviation,gross_premium,60300000000.0,data/raw/bulletin_2025_Q2.pdf,3,Table 1 gross and net premium written
+2025,2025,2,non_life,_market,,Oil and gas,nl_oil_gas,gross_premium,254700000000.0,data/raw/bulletin_2025_Q2.pdf,3,Table 1 gross and net premium written
+2025,2025,2,non_life,_market,,Miscellaneous,nl_other,gross_premium,72900000000.0,data/raw/bulletin_2025_Q2.pdf,3,Table 1 gross and net premium written
+2025,2025,2,life,_market,,Life,total,gross_premium,397500000000.0,data/raw/bulletin_2025_Q2.pdf,3,Table 1 gross and net premium written
+2025,2025,2,all,_market,,Market,all_classes,gross_premium,1213700000000.0,data/raw/bulletin_2025_Q2.pdf,3,Table 1 gross and net premium written
+2025,2025,2,non_life,_market,,Non-life (sum of classes),nl_total,gross_premium,816200000000.0,data/raw/bulletin_2025_Q2.pdf,3,Table 1 gross and net premium written
+2025,2025,2,non_life,_market,,Motor,nl_motor,net_earned_premium,96300000000.0,data/raw/bulletin_2025_Q2.pdf,3,Table 1 gross and net premium written
+2025,2025,2,non_life,_market,,Fire,nl_property,net_earned_premium,91400000000.0,data/raw/bulletin_2025_Q2.pdf,3,Table 1 gross and net premium written
+2025,2025,2,non_life,_market,,General accident,nl_accident,net_earned_premium,39300000000.0,data/raw/bulletin_2025_Q2.pdf,3,Table 1 gross and net premium written
+2025,2025,2,non_life,_market,,Marine,nl_marine_aviation,net_earned_premium,45100000000.0,data/raw/bulletin_2025_Q2.pdf,3,Table 1 gross and net premium written
+2025,2025,2,non_life,_market,,Aviation,nl_marine_aviation,net_earned_premium,9600000000.0,data/raw/bulletin_2025_Q2.pdf,3,Table 1 gross and net premium written
+2025,2025,2,non_life,_market,,Oil and gas,nl_oil_gas,net_earned_premium,86200000000.0,data/raw/bulletin_2025_Q2.pdf,3,Table 1 gross and net premium written
+2025,2025,2,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,40900000000.0,data/raw/bulletin_2025_Q2.pdf,3,Table 1 gross and net premium written
+2025,2025,2,life,_market,,Life,total,net_earned_premium,189800000000.0,data/raw/bulletin_2025_Q2.pdf,3,Table 1 gross and net premium written
+2025,2025,2,all,_market,,Market,all_classes,net_earned_premium,598600000000.0,data/raw/bulletin_2025_Q2.pdf,3,Table 1 gross and net premium written
+2025,2025,2,non_life,_market,,Non-life (sum of classes),nl_total,net_earned_premium,408800000000.0,data/raw/bulletin_2025_Q2.pdf,3,Table 1 gross and net premium written
+2025,2025,2,non_life,_market,,Motor,nl_motor,gross_claims,20300000000.0,data/raw/bulletin_2025_Q2.pdf,8,Table 3 gross and net claims
+2025,2025,2,non_life,_market,,Fire,nl_property,gross_claims,26900000000.0,data/raw/bulletin_2025_Q2.pdf,8,Table 3 gross and net claims
+2025,2025,2,non_life,_market,,General accident,nl_accident,gross_claims,14800000000.0,data/raw/bulletin_2025_Q2.pdf,8,Table 3 gross and net claims
+2025,2025,2,non_life,_market,,Marine,nl_marine_aviation,gross_claims,96800000000.0,data/raw/bulletin_2025_Q2.pdf,8,Table 3 gross and net claims
+2025,2025,2,non_life,_market,,Aviation,nl_marine_aviation,gross_claims,8900000000.0,data/raw/bulletin_2025_Q2.pdf,8,Table 3 gross and net claims
+2025,2025,2,non_life,_market,,Oil and gas,nl_oil_gas,gross_claims,59900000000.0,data/raw/bulletin_2025_Q2.pdf,8,Table 3 gross and net claims
+2025,2025,2,non_life,_market,,Miscellaneous,nl_other,gross_claims,69400000000.0,data/raw/bulletin_2025_Q2.pdf,8,Table 3 gross and net claims
+2025,2025,2,life,_market,,Life,total,gross_claims,123200000000.0,data/raw/bulletin_2025_Q2.pdf,8,Table 3 gross and net claims
+2025,2025,2,all,_market,,Market,all_classes,gross_claims,420200000000.0,data/raw/bulletin_2025_Q2.pdf,8,Table 3 gross and net claims
+2025,2025,2,non_life,_market,,Non-life (sum of classes),nl_total,gross_claims,297000000000.0,data/raw/bulletin_2025_Q2.pdf,8,Table 3 gross and net claims
+2025,2025,2,non_life,_market,,Motor,nl_motor,claims,19900000000.0,data/raw/bulletin_2025_Q2.pdf,8,Table 3 gross and net claims
+2025,2025,2,non_life,_market,,Fire,nl_property,claims,19500000000.0,data/raw/bulletin_2025_Q2.pdf,8,Table 3 gross and net claims
+2025,2025,2,non_life,_market,,General accident,nl_accident,claims,14700000000.0,data/raw/bulletin_2025_Q2.pdf,8,Table 3 gross and net claims
+2025,2025,2,non_life,_market,,Marine,nl_marine_aviation,claims,67500000000.0,data/raw/bulletin_2025_Q2.pdf,8,Table 3 gross and net claims
+2025,2025,2,non_life,_market,,Aviation,nl_marine_aviation,claims,9400000000.0,data/raw/bulletin_2025_Q2.pdf,8,Table 3 gross and net claims
+2025,2025,2,non_life,_market,,Oil and gas,nl_oil_gas,claims,49600000000.0,data/raw/bulletin_2025_Q2.pdf,8,Table 3 gross and net claims
+2025,2025,2,non_life,_market,,Miscellaneous,nl_other,claims,67500000000.0,data/raw/bulletin_2025_Q2.pdf,8,Table 3 gross and net claims
+2025,2025,2,life,_market,,Life,total,claims,108400000000.0,data/raw/bulletin_2025_Q2.pdf,8,Table 3 gross and net claims
+2025,2025,2,all,_market,,Market,all_classes,claims,356500000000.0,data/raw/bulletin_2025_Q2.pdf,8,Table 3 gross and net claims
+2025,2025,2,non_life,_market,,Non-life (sum of classes),nl_total,claims,248100000000.0,data/raw/bulletin_2025_Q2.pdf,8,Table 3 gross and net claims
+2025,2025,4,non_life,_market,,Motor,nl_motor,gross_premium,252800000000.0,data/raw/bulletin_2025_Q4.pdf,3,Table 1 gross and net premium written
+2025,2025,4,non_life,_market,,Fire,nl_property,gross_premium,321100000000.0,data/raw/bulletin_2025_Q4.pdf,3,Table 1 gross and net premium written
+2025,2025,4,non_life,_market,,General accident,nl_accident,gross_premium,149600000000.0,data/raw/bulletin_2025_Q4.pdf,3,Table 1 gross and net premium written
+2025,2025,4,non_life,_market,,Marine,nl_marine_aviation,gross_premium,137200000000.0,data/raw/bulletin_2025_Q4.pdf,3,Table 1 gross and net premium written
+2025,2025,4,non_life,_market,,Aviation,nl_marine_aviation,gross_premium,49800000000.0,data/raw/bulletin_2025_Q4.pdf,3,Table 1 gross and net premium written
+2025,2025,4,non_life,_market,,Oil and gas,nl_oil_gas,gross_premium,476600000000.0,data/raw/bulletin_2025_Q4.pdf,3,Table 1 gross and net premium written
+2025,2025,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,187300000000.0,data/raw/bulletin_2025_Q4.pdf,3,Table 1 gross and net premium written
+2025,2025,4,life,_market,,Life,total,gross_premium,727400000000.0,data/raw/bulletin_2025_Q4.pdf,3,Table 1 gross and net premium written
+2025,2025,4,all,_market,,Market,all_classes,gross_premium,2301800000000.0,data/raw/bulletin_2025_Q4.pdf,3,Table 1 gross and net premium written
+2025,2025,4,non_life,_market,,Non-life (sum of classes),nl_total,gross_premium,1574400000000.0,data/raw/bulletin_2025_Q4.pdf,3,Table 1 gross and net premium written
+2025,2025,4,non_life,_market,,Motor,nl_motor,net_earned_premium,211500000000.0,data/raw/bulletin_2025_Q4.pdf,3,Table 1 gross and net premium written
+2025,2025,4,non_life,_market,,Fire,nl_property,net_earned_premium,189300000000.0,data/raw/bulletin_2025_Q4.pdf,3,Table 1 gross and net premium written
+2025,2025,4,non_life,_market,,General accident,nl_accident,net_earned_premium,85500000000.0,data/raw/bulletin_2025_Q4.pdf,3,Table 1 gross and net premium written
+2025,2025,4,non_life,_market,,Marine,nl_marine_aviation,net_earned_premium,59200000000.0,data/raw/bulletin_2025_Q4.pdf,3,Table 1 gross and net premium written
+2025,2025,4,non_life,_market,,Aviation,nl_marine_aviation,net_earned_premium,14100000000.0,data/raw/bulletin_2025_Q4.pdf,3,Table 1 gross and net premium written
+2025,2025,4,non_life,_market,,Oil and gas,nl_oil_gas,net_earned_premium,182500000000.0,data/raw/bulletin_2025_Q4.pdf,3,Table 1 gross and net premium written
+2025,2025,4,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,83700000000.0,data/raw/bulletin_2025_Q4.pdf,3,Table 1 gross and net premium written
+2025,2025,4,life,_market,,Life,total,net_earned_premium,386700000000.0,data/raw/bulletin_2025_Q4.pdf,3,Table 1 gross and net premium written
+2025,2025,4,all,_market,,Market,all_classes,net_earned_premium,1212500000000.0,data/raw/bulletin_2025_Q4.pdf,3,Table 1 gross and net premium written
+2025,2025,4,non_life,_market,,Non-life (sum of classes),nl_total,net_earned_premium,825800000000.0,data/raw/bulletin_2025_Q4.pdf,3,Table 1 gross and net premium written
+2026,2026,2,non_life,_market,,Motor,nl_motor,gross_premium,162400000000.0,data/raw/bulletin_2026_Q2.pdf,3,Table 1 gross and net premium written
+2026,2026,2,non_life,_market,,Fire,nl_property,gross_premium,170500000000.0,data/raw/bulletin_2026_Q2.pdf,3,Table 1 gross and net premium written
+2026,2026,2,non_life,_market,,General accident,nl_accident,gross_premium,73500000000.0,data/raw/bulletin_2026_Q2.pdf,3,Table 1 gross and net premium written
+2026,2026,2,non_life,_market,,Marine,nl_marine_aviation,gross_premium,76200000000.0,data/raw/bulletin_2026_Q2.pdf,3,Table 1 gross and net premium written
+2026,2026,2,non_life,_market,,Aviation,nl_marine_aviation,gross_premium,61500000000.0,data/raw/bulletin_2026_Q2.pdf,3,Table 1 gross and net premium written
+2026,2026,2,non_life,_market,,Oil and gas,nl_oil_gas,gross_premium,235200000000.0,data/raw/bulletin_2026_Q2.pdf,3,Table 1 gross and net premium written
+2026,2026,2,non_life,_market,,Miscellaneous,nl_other,gross_premium,71100000000.0,data/raw/bulletin_2026_Q2.pdf,3,Table 1 gross and net premium written
+2026,2026,2,life,_market,,Life,total,gross_premium,434800000000.0,data/raw/bulletin_2026_Q2.pdf,3,Table 1 gross and net premium written
+2026,2026,2,all,_market,,Market,all_classes,gross_premium,1285200000000.0,data/raw/bulletin_2026_Q2.pdf,3,Table 1 gross and net premium written
+2026,2026,2,non_life,_market,,Non-life (sum of classes),nl_total,gross_premium,850400000000.0,data/raw/bulletin_2026_Q2.pdf,3,Table 1 gross and net premium written
+2026,2026,2,non_life,_market,,Motor,nl_motor,net_earned_premium,109600000000.0,data/raw/bulletin_2026_Q2.pdf,3,Table 1 gross and net premium written
+2026,2026,2,non_life,_market,,Fire,nl_property,net_earned_premium,81700000000.0,data/raw/bulletin_2026_Q2.pdf,3,Table 1 gross and net premium written
+2026,2026,2,non_life,_market,,General accident,nl_accident,net_earned_premium,24300000000.0,data/raw/bulletin_2026_Q2.pdf,3,Table 1 gross and net premium written
+2026,2026,2,non_life,_market,,Marine,nl_marine_aviation,net_earned_premium,43100000000.0,data/raw/bulletin_2026_Q2.pdf,3,Table 1 gross and net premium written
+2026,2026,2,non_life,_market,,Aviation,nl_marine_aviation,net_earned_premium,12200000000.0,data/raw/bulletin_2026_Q2.pdf,3,Table 1 gross and net premium written
+2026,2026,2,non_life,_market,,Oil and gas,nl_oil_gas,net_earned_premium,55100000000.0,data/raw/bulletin_2026_Q2.pdf,3,Table 1 gross and net premium written
+2026,2026,2,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,42400000000.0,data/raw/bulletin_2026_Q2.pdf,3,Table 1 gross and net premium written
+2026,2026,2,life,_market,,Life,total,net_earned_premium,255800000000.0,data/raw/bulletin_2026_Q2.pdf,3,Table 1 gross and net premium written
+2026,2026,2,all,_market,,Market,all_classes,net_earned_premium,624200000000.0,data/raw/bulletin_2026_Q2.pdf,3,Table 1 gross and net premium written
+2026,2026,2,non_life,_market,,Non-life (sum of classes),nl_total,net_earned_premium,368400000000.0,data/raw/bulletin_2026_Q2.pdf,3,Table 1 gross and net premium written
+2026,2026,2,non_life,_market,,Motor,nl_motor,gross_claims,42500000000.0,data/raw/bulletin_2026_Q2.pdf,8,Table 3 gross and net claims
+2026,2026,2,non_life,_market,,Fire,nl_property,gross_claims,81700000000.0,data/raw/bulletin_2026_Q2.pdf,8,Table 3 gross and net claims
+2026,2026,2,non_life,_market,,General accident,nl_accident,gross_claims,38500000000.0,data/raw/bulletin_2026_Q2.pdf,8,Table 3 gross and net claims
+2026,2026,2,non_life,_market,,Marine,nl_marine_aviation,gross_claims,36500000000.0,data/raw/bulletin_2026_Q2.pdf,8,Table 3 gross and net claims
+2026,2026,2,non_life,_market,,Aviation,nl_marine_aviation,gross_claims,8000000000.0,data/raw/bulletin_2026_Q2.pdf,8,Table 3 gross and net claims
+2026,2026,2,non_life,_market,,Oil and gas,nl_oil_gas,gross_claims,31000000000.0,data/raw/bulletin_2026_Q2.pdf,8,Table 3 gross and net claims
+2026,2026,2,non_life,_market,,Miscellaneous,nl_other,gross_claims,27400000000.0,data/raw/bulletin_2026_Q2.pdf,8,Table 3 gross and net claims
+2026,2026,2,life,_market,,Life,total,gross_claims,103600000000.0,data/raw/bulletin_2026_Q2.pdf,8,Table 3 gross and net claims
+2026,2026,2,all,_market,,Market,all_classes,gross_claims,369200000000.0,data/raw/bulletin_2026_Q2.pdf,8,Table 3 gross and net claims
+2026,2026,2,non_life,_market,,Non-life (sum of classes),nl_total,gross_claims,265600000000.0,data/raw/bulletin_2026_Q2.pdf,8,Table 3 gross and net claims
+2026,2026,2,non_life,_market,,Motor,nl_motor,claims,32900000000.0,data/raw/bulletin_2026_Q2.pdf,8,Table 3 gross and net claims
+2026,2026,2,non_life,_market,,Fire,nl_property,claims,54300000000.0,data/raw/bulletin_2026_Q2.pdf,8,Table 3 gross and net claims
+2026,2026,2,non_life,_market,,General accident,nl_accident,claims,28300000000.0,data/raw/bulletin_2026_Q2.pdf,8,Table 3 gross and net claims
+2026,2026,2,non_life,_market,,Marine,nl_marine_aviation,claims,30600000000.0,data/raw/bulletin_2026_Q2.pdf,8,Table 3 gross and net claims
+2026,2026,2,non_life,_market,,Aviation,nl_marine_aviation,claims,7000000000.0,data/raw/bulletin_2026_Q2.pdf,8,Table 3 gross and net claims
+2026,2026,2,non_life,_market,,Oil and gas,nl_oil_gas,claims,14800000000.0,data/raw/bulletin_2026_Q2.pdf,8,Table 3 gross and net claims
+2026,2026,2,non_life,_market,,Miscellaneous,nl_other,claims,13400000000.0,data/raw/bulletin_2026_Q2.pdf,8,Table 3 gross and net claims
+2026,2026,2,life,_market,,Life,total,claims,97800000000.0,data/raw/bulletin_2026_Q2.pdf,8,Table 3 gross and net claims
+2026,2026,2,all,_market,,Market,all_classes,claims,279100000000.0,data/raw/bulletin_2026_Q2.pdf,8,Table 3 gross and net claims
+2026,2026,2,non_life,_market,,Non-life (sum of classes),nl_total,claims,181300000000.0,data/raw/bulletin_2026_Q2.pdf,8,Table 3 gross and net claims
+2021,2021,4,life,_market,,Individual life (from share),individual_life,gross_premium,122596600000.0,data/raw/bulletin_2021_Q4.pdf,5,derived: printed premium x printed share of life premium
+2021,2021,4,life,_market,,Group life (from share),group_life,gross_premium,70316600000.0,data/raw/bulletin_2021_Q4.pdf,5,derived: printed premium x printed share of life premium
+2021,2021,4,life,_market,,Annuity (from share),annuities,gross_premium,68486800000.0,data/raw/bulletin_2021_Q4.pdf,5,derived: printed premium x printed share of life premium
+2022,2022,4,life,_market,,Individual life (from share),individual_life,gross_premium,119621400000.0,data/raw/bulletin_2022_Q4.pdf,5,derived: printed premium x printed share of life premium
+2022,2022,4,life,_market,,Group life (from share),group_life,gross_premium,106915500000.0,data/raw/bulletin_2022_Q4.pdf,5,derived: printed premium x printed share of life premium
+2022,2022,4,life,_market,,Annuity (from share),annuities,gross_premium,83363100000.0,data/raw/bulletin_2022_Q4.pdf,5,derived: printed premium x printed share of life premium
+2025,2025,4,life,_market,,Individual life (from share),individual_life,gross_premium,263318800000.0,data/raw/bulletin_2025_Q4.pdf,5,derived: printed premium x printed share of life premium
+2025,2025,4,life,_market,,Group life (from share),group_life,gross_premium,141843000000.0,data/raw/bulletin_2025_Q4.pdf,5,derived: printed premium x printed share of life premium
+2025,2025,4,life,_market,,Annuity (from share),annuities,gross_premium,322238200000.0,data/raw/bulletin_2025_Q4.pdf,5,derived: printed premium x printed share of life premium
+2025,2025,2,life,_market,,Individual life (from share),individual_life,gross_premium,114082500000.0,data/raw/bulletin_2025_Q2.pdf,5,derived: printed premium x printed share of life premium
+2025,2025,2,life,_market,,Group life (from share),group_life,gross_premium,117262500000.0,data/raw/bulletin_2025_Q2.pdf,5,derived: printed premium x printed share of life premium
+2025,2025,2,life,_market,,Annuity (from share),annuities,gross_premium,166155000000.0,data/raw/bulletin_2025_Q2.pdf,5,derived: printed premium x printed share of life premium
+2026,2026,2,life,_market,,Individual life (from share),individual_life,gross_premium,188703200000.0,data/raw/bulletin_2026_Q2.pdf,5,derived: printed premium x printed share of life premium
+2026,2026,2,life,_market,,Group life (from share),group_life,gross_premium,119570000000.0,data/raw/bulletin_2026_Q2.pdf,5,derived: printed premium x printed share of life premium
+2026,2026,2,life,_market,,Annuity (from share),annuities,gross_premium,126526800000.0,data/raw/bulletin_2026_Q2.pdf,5,derived: printed premium x printed share of life premium
+2021,2021,4,non_life,_market,,Motor,nl_motor,net_premium,51273200000.0,data/raw/bulletin_2021_Q4.pdf,7,derived: printed premium x printed retention ratio (table 2)
+2021,2021,4,non_life,_market,,Fire,nl_property,net_premium,35490000000.0,data/raw/bulletin_2021_Q4.pdf,7,derived: printed premium x printed retention ratio (table 2)
+2021,2021,4,non_life,_market,,General accident,nl_accident,net_premium,24916200000.0,data/raw/bulletin_2021_Q4.pdf,7,derived: printed premium x printed retention ratio (table 2)
+2021,2021,4,non_life,_market,,Marine and aviation,nl_marine_aviation,net_premium,28485000000.0,data/raw/bulletin_2021_Q4.pdf,7,derived: printed premium x printed retention ratio (table 2)
+2021,2021,4,non_life,_market,,Oil and gas,nl_oil_gas,net_premium,37914000000.0,data/raw/bulletin_2021_Q4.pdf,7,derived: printed premium x printed retention ratio (table 2)
+2021,2021,4,non_life,_market,,Miscellaneous,nl_other,net_premium,22588200000.0,data/raw/bulletin_2021_Q4.pdf,7,derived: printed premium x printed retention ratio (table 2)
+2021,2021,4,life,_market,,Life,total,net_premium,240749400000.0,data/raw/bulletin_2021_Q4.pdf,7,derived: printed premium x printed retention ratio (table 2)
+2021,2021,4,non_life,_market,,Non-life,nl_total,net_premium,200666600000.0,data/raw/bulletin_2021_Q4.pdf,7,derived: printed premium x printed retention ratio (table 2)
+2021,2021,4,all,_market,,Market,all_classes,net_premium,441416000000.0,data/raw/bulletin_2021_Q4.pdf,7,derived: printed premium x printed retention ratio (table 2)
+2022,2022,4,non_life,_market,,Motor,nl_motor,net_premium,58468000000.0,data/raw/bulletin_2022_Q4.pdf,7,derived: printed premium x printed retention ratio (table 2)
+2022,2022,4,non_life,_market,,Fire,nl_property,net_premium,48952800000.0,data/raw/bulletin_2022_Q4.pdf,7,derived: printed premium x printed retention ratio (table 2)
+2022,2022,4,non_life,_market,,General accident,nl_accident,net_premium,30610400000.0,data/raw/bulletin_2022_Q4.pdf,7,derived: printed premium x printed retention ratio (table 2)
+2022,2022,4,non_life,_market,,Marine and aviation,nl_marine_aviation,net_premium,28407000000.0,data/raw/bulletin_2022_Q4.pdf,7,derived: printed premium x printed retention ratio (table 2)
+2022,2022,4,non_life,_market,,Oil and gas,nl_oil_gas,net_premium,43995000000.0,data/raw/bulletin_2022_Q4.pdf,7,derived: printed premium x printed retention ratio (table 2)
+2022,2022,4,non_life,_market,,Miscellaneous,nl_other,net_premium,20564600000.0,data/raw/bulletin_2022_Q4.pdf,7,derived: printed premium x printed retention ratio (table 2)
+2022,2022,4,life,_market,,Life,total,net_premium,289136700000.0,data/raw/bulletin_2022_Q4.pdf,7,derived: printed premium x printed retention ratio (table 2)
+2022,2022,4,non_life,_market,,Non-life,nl_total,net_premium,230997800000.0,data/raw/bulletin_2022_Q4.pdf,7,derived: printed premium x printed retention ratio (table 2)
+2022,2022,4,all,_market,,Market,all_classes,net_premium,520134500000.0,data/raw/bulletin_2022_Q4.pdf,7,derived: printed premium x printed retention ratio (table 2)
+2025,2025,4,non_life,_market,,Motor,nl_motor,net_premium,238643200000.0,data/raw/bulletin_2025_Q4.pdf,6,derived: printed premium x printed retention ratio (table 2)
+2025,2025,4,non_life,_market,,Fire,nl_property,net_premium,205182900000.0,data/raw/bulletin_2025_Q4.pdf,6,derived: printed premium x printed retention ratio (table 2)
+2025,2025,4,non_life,_market,,General accident,nl_accident,net_premium,108759200000.0,data/raw/bulletin_2025_Q4.pdf,6,derived: printed premium x printed retention ratio (table 2)
+2025,2025,4,non_life,_market,,Marine,nl_marine_aviation,net_premium,64346800000.0,data/raw/bulletin_2025_Q4.pdf,6,derived: printed premium x printed retention ratio (table 2)
+2025,2025,4,non_life,_market,,Aviation,nl_marine_aviation,net_premium,14989800000.0,data/raw/bulletin_2025_Q4.pdf,6,derived: printed premium x printed retention ratio (table 2)
+2025,2025,4,non_life,_market,,Oil and gas,nl_oil_gas,net_premium,205891200000.0,data/raw/bulletin_2025_Q4.pdf,6,derived: printed premium x printed retention ratio (table 2)
+2025,2025,4,non_life,_market,,Miscellaneous,nl_other,net_premium,116126000000.0,data/raw/bulletin_2025_Q4.pdf,6,derived: printed premium x printed retention ratio (table 2)
+2025,2025,4,life,_market,,Life,total,net_premium,684483400000.0,data/raw/bulletin_2025_Q4.pdf,6,derived: printed premium x printed retention ratio (table 2)
+2025,2025,4,non_life,_market,,Non-life,nl_total,net_premium,953939100000.0,data/raw/bulletin_2025_Q4.pdf,6,derived: printed premium x printed retention ratio (table 2)
+2021,2021,4,non_life,_market,,Non-life,nl_total,claims,83817000000.0,data/raw/bulletin_2021_Q4.pdf,9,derived: printed net loss ratio x net premium
+2021,2021,4,life,_market,,Life,total,claims,149956100000.0,data/raw/bulletin_2021_Q4.pdf,9,derived: printed net loss ratio x net premium
+2021,2021,4,all,_market,,Market,all_classes,claims,233600000000.0,data/raw/bulletin_2021_Q4.pdf,9,net claims in the text
+2021,2021,4,all,_market,,Market,all_classes,gross_claims,336800000000.0,data/raw/bulletin_2021_Q4.pdf,9,gross claims in the text
+2021,2021,4,non_life,_market,,Non-life,nl_total,gross_claims,178714285714.29,data/raw/bulletin_2021_Q4.pdf,9,derived: printed net loss ratio x net premium / settlement ratio
+2021,2021,4,life,_market,,Life,total,gross_claims,158515961945.03,data/raw/bulletin_2021_Q4.pdf,9,derived: printed net loss ratio x net premium / settlement ratio
+2022,2022,4,non_life,_market,,Non-life,nl_total,claims,110678100000.0,data/raw/bulletin_2022_Q4.pdf,9,derived: printed net loss ratio x net premium
+2022,2022,4,life,_market,,Life,total,claims,134431500000.0,data/raw/bulletin_2022_Q4.pdf,9,derived: printed net loss ratio x net premium
+2022,2022,4,all,_market,,Market,all_classes,claims,244300000000.0,data/raw/bulletin_2022_Q4.pdf,8,net claims in the text
+2022,2022,4,all,_market,,Market,all_classes,gross_claims,318200000000.0,data/raw/bulletin_2022_Q4.pdf,8,gross claims in the text
+2022,2022,4,non_life,_market,,Non-life,nl_total,gross_claims,173748979591.84,data/raw/bulletin_2022_Q4.pdf,9,derived: printed net loss ratio x net premium / settlement ratio
+2022,2022,4,life,_market,,Life,total,gross_claims,142105179704.02,data/raw/bulletin_2022_Q4.pdf,9,derived: printed net loss ratio x net premium / settlement ratio
+2024,2024,4,non_life,_market,,Non-life,nl_total,claims,450502400000.0,data/raw/bulletin_2024_Q4.pdf,10,derived: printed net loss ratio x net premium
+2024,2024,4,life,_market,,Life,total,claims,184928500000.0,data/raw/bulletin_2024_Q4.pdf,10,derived: printed net loss ratio x net premium
+2024,2024,4,all,_market,,Market,all_classes,claims,622000000000.0,data/raw/bulletin_2024_Q4.pdf,9,net claims in the text
+2024,2024,4,all,_market,,Market,all_classes,gross_claims,779500000000.0,data/raw/bulletin_2024_Q4.pdf,9,gross claims in the text
+2024,2024,4,non_life,_market,,Non-life,nl_total,gross_claims,576827656850.19,data/raw/bulletin_2024_Q4.pdf,10,derived: printed net loss ratio x net premium / settlement ratio
+2024,2024,4,life,_market,,Life,total,gross_claims,220152976190.48,data/raw/bulletin_2024_Q4.pdf,10,derived: printed net loss ratio x net premium / settlement ratio
+2025,2025,4,non_life,_market,,Non-life,nl_total,claims,407119400000.0,data/raw/bulletin_2025_Q4.pdf,8,derived: printed net loss ratio x net premium
+2025,2025,4,life,_market,,Life,total,claims,121423800000.0,data/raw/bulletin_2025_Q4.pdf,8,derived: printed net loss ratio x net premium
+2025,2025,4,all,_market,,Market,all_classes,claims,528300000000.0,data/raw/bulletin_2025_Q4.pdf,8,net claims in the text
+2025,2025,4,all,_market,,Market,all_classes,gross_claims,724700000000.0,data/raw/bulletin_2025_Q4.pdf,8,gross claims in the text
+2025,2025,4,non_life,_market,,Non-life,nl_total,gross_claims,539230993377.48,data/raw/bulletin_2025_Q4.pdf,8,derived: printed net loss ratio x net premium / settlement ratio
+2025,2025,4,life,_market,,Life,total,gross_claims,185379847328.24,data/raw/bulletin_2025_Q4.pdf,8,derived: printed net loss ratio x net premium / settlement ratio
+2024,2024,2,non_life,_market,,Non-life,nl_total,claims,141341200000.0,data/raw/bulletin_2024_Q2.pdf,9,derived: printed net loss ratio x net premium
+2024,2024,2,life,_market,,Life,total,claims,118241600000.0,data/raw/bulletin_2024_Q2.pdf,9,derived: printed net loss ratio x net premium
+2024,2024,2,all,_market,,Market,all_classes,claims,259400000000.0,data/raw/bulletin_2024_Q2.pdf,8,net claims in the text
+2024,2024,2,all,_market,,Market,all_classes,gross_claims,297900000000.0,data/raw/bulletin_2024_Q2.pdf,8,gross claims in the text
+2021,2021,4,non_life,_market,,Non-life,nl_total,total_assets,1142100000000.0,data/raw/bulletin_2021_Q4.pdf,11,Table 5 total assets
+2021,2021,4,life,_market,,Life,total,total_assets,1088000000000.0,data/raw/bulletin_2021_Q4.pdf,11,Table 5 total assets
+2022,2022,4,non_life,_market,,Non-life,nl_total,total_assets,1122100000000.0,data/raw/bulletin_2022_Q4.pdf,10,Table 5 total assets
+2022,2022,4,life,_market,,Life,total,total_assets,1206600000000.0,data/raw/bulletin_2022_Q4.pdf,10,Table 5 total assets
+2023,2023,4,non_life,_market,,Non-life,nl_total,total_assets,1668900000000.0,data/raw/bulletin_2023_Q4.pdf,11,Table 5 total assets
+2023,2023,4,life,_market,,Life,total,total_assets,1004200000000.0,data/raw/bulletin_2023_Q4.pdf,11,Table 5 total assets
+2024,2024,4,non_life,_market,,Non-life,nl_total,total_assets,2324300000000.0,data/raw/bulletin_2024_Q4.pdf,11,Table 5 total assets
+2024,2024,4,life,_market,,Life,total,total_assets,1533300000000.0,data/raw/bulletin_2024_Q4.pdf,11,Table 5 total assets
+2025,2025,4,non_life,_market,,Non-life,nl_total,total_assets,2602400000000.0,data/raw/bulletin_2025_Q4.pdf,10,Table 5 total assets
+2025,2025,4,life,_market,,Life,total,total_assets,2189200000000.0,data/raw/bulletin_2025_Q4.pdf,10,Table 5 total assets
+2024,2024,2,non_life,_market,,Non-life,nl_total,total_assets,2292400000000.0,data/raw/bulletin_2024_Q2.pdf,10,Table 5 total assets
+2024,2024,2,life,_market,,Life,total,total_assets,1395500000000.0,data/raw/bulletin_2024_Q2.pdf,10,Table 5 total assets
+2025,2025,2,non_life,_market,,Non-life,nl_total,total_assets,2486000000000.0,data/raw/bulletin_2025_Q2.pdf,10,Table 5 total assets
+2025,2025,2,life,_market,,Life,total,total_assets,1911200000000.0,data/raw/bulletin_2025_Q2.pdf,10,Table 5 total assets
+2026,2026,2,non_life,_market,,Non-life,nl_total,total_assets,3246200000000.0,data/raw/bulletin_2026_Q2.pdf,10,Table 5 total assets
+2026,2026,2,life,_market,,Life,total,total_assets,2276200000000.0,data/raw/bulletin_2026_Q2.pdf,10,Table 5 total assets

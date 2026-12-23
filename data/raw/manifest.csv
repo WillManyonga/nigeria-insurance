@@ -1,0 +1,11 @@
+kind,year,quarter,status,path,bytes,sha256,url
+annual_report,2020,,ok,annual_2011_2020.pdf,467486,fbaa106418695395712c382a449f92ef7498d42925b1cd541d8d19160c772246,https://naicom.gov.ng/wp-content/uploads/2026/07/Annual-Statistical-Market-Report-2011-2020.pdf
+annual_report,2013,,ok,annual_2013.pdf,393536,2a8bb797fe15a0b0a26473b46b5f0fcec1f4b39a151168976dba311e37f48f2a,https://naicom.gov.ng/wp-content/uploads/2026/07/Annual-Statistical-Market-Report-2013.pdf
+bulletin,2021,4,ok,bulletin_2021_Q4.pdf,388541,9ca7638b6d4d27a7076ec8659858007c75d306fba41a2082e0368f91970e2167,https://naicom.gov.ng/wp-content/uploads/2026/07/Bulletin-of-the-Ins.-Mkt.-Performance-Q4-2021.pdf
+bulletin,2022,4,ok,bulletin_2022_Q4.pdf,382223,623fbf232385442bac23c1fcf7e71c40873be06d0a209334b4f90a7bcaa57652,https://naicom.gov.ng/wp-content/uploads/2026/07/Bulletin-of-the-Insurance-Market-Performance-Q4-2022.pdf
+bulletin,2023,4,ok,bulletin_2023_Q4.pdf,1173779,cfcd6538da7eb1c4ae59a85a7e6c7afd1c163e51ec330cbaf31049930e3f3534,https://naicom.gov.ng/wp-content/uploads/2026/07/Bulletin-of-the-Insurance-Market-Performance-Q4-2023.pdf
+bulletin,2024,2,ok,bulletin_2024_Q2.pdf,945431,4b5af938dc524b0b5390ec429645d4cd5bc7dcfe9795b0e80c4e002db6406c94,https://naicom.gov.ng/wp-content/uploads/2026/07/Bulletin-of-the-Insurance-Market-Performance-Q2-2024.pdf
+bulletin,2024,4,ok,bulletin_2024_Q4.pdf,498078,1ffa57ccfeac036a55136b448e343111d40c3c4bb5a1b7ce6dfd954a6afea8ac,https://naicom.gov.ng/wp-content/uploads/2026/07/Bulletin-of-the-Insurance-Market-Performance-Q4-2024.pdf
+bulletin,2025,2,ok,bulletin_2025_Q2.pdf,294947,c38982a4e05363367cadbde3b924da90e0a173fa2e5cf98c935cd4051f7721c6,https://naicom.gov.ng/wp-content/uploads/2026/07/Bulletin-of-the-Insurance-Market-Performance-Q2-2025.pdf
+bulletin,2025,4,ok,bulletin_2025_Q4.pdf,1387561,bf2f736d6f378b0cc539b72a142f45ff989dfbcc32d11af594e96682e76c254a,https://naicom.gov.ng/wp-content/uploads/2026/07/Bulletin-of-the-Insurance-Market-Performance-Q4-2025.pdf
+bulletin,2026,2,ok,bulletin_2026_Q2.pdf,1564593,5ee784925209251e34a3344b2435429c9f767d0a323c26dbd51d025ff0140bec,https://naicom.gov.ng/wp-content/uploads/2026/09/Bulletin-of-the-Insurance-Market-Performance-Q2-2026.pdf
